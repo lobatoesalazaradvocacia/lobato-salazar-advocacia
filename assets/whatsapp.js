@@ -24,5 +24,8 @@
     var url = new URL(link.href);
     url.searchParams.set("text", mensagem());
     link.href = url.toString();
+    // Conta o clique no contador de visitas (Umami, estatisticas.lobatoesalazar.cloud).
+    // Se o contador não carregou (bloqueador de anúncio), o WhatsApp abre do mesmo jeito.
+    try { if (window.umami && window.umami.track) window.umami.track('whatsapp', { area: areaAberta() || 'geral' }); } catch (e) {}
   }, true);
 })();
