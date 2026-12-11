@@ -1,0 +1,482 @@
+/* Estilo de todas as páginas do site (11/12/2026).
+
+   Antes cada página trazia a sua cópia do estilo dentro do próprio arquivo, e
+   as cópias foram se afastando: a Equipe ficou sem "Escritório" no menu, o
+   rodapé de uma página não era o da outra. Agora é um arquivo só.
+
+   As páginas de Artigos e a calculadora são do sistema (outro repositório) e
+   têm a sua própria cópia deste visual em apps/artigos/templates/artigos/
+   publico_base.html. Mudou cor, menu ou rodapé aqui? Mude lá também. */
+
+:root{
+  --ink:#0F2116;
+  --ink-2:#16301F;
+  --ink-3:#1C3B26;
+  --gold-1:#F5CEA7;
+  --gold-2:#C69C74;
+  --gold-3:#9C6F46;
+  --gold-4:#724116;
+  --red:#D8291E;
+  --cream:#F3ECDA;
+  /* Texto de apoio. Era #9FB0A2 em letra de 11px: passava na conta do
+     contraste, mas na tela sumia. Clareou e nenhuma letra fica abaixo de 12,5px. */
+  --muted:#B7C3B9;
+  --texto:#D3DCD4;
+  --line: rgba(198,156,116,.24);
+  --display:'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --sans:'Manrope', -apple-system, 'Segoe UI', sans-serif;
+  --max:1680px;
+  --ease: cubic-bezier(.22,.61,.36,1);
+  /* Altura do cabeçalho fixo mais uma folga: é quanto a página desce a mais
+     ao ir para uma âncora, para o título não ficar escondido atrás dele. */
+  --sob-o-topo:108px;
+}
+*{ box-sizing:border-box; }
+html{ color-scheme: dark; scroll-behavior:smooth; scroll-padding-top: var(--sob-o-topo); }
+body{
+  margin:0; background: var(--ink); color: var(--cream); font-family: var(--sans);
+  font-size:16px; line-height:1.65; -webkit-font-smoothing:antialiased; position:relative;
+  opacity:1; transition: opacity .32s var(--ease);
+}
+body.page-leaving{ opacity:0; }
+a{ color:inherit; }
+img{ max-width:100%; display:block; }
+h1,h2,h3{ font-family: var(--display); font-weight:600; line-height:1.12; text-wrap:balance; margin:0; }
+p{ margin:0; }
+ul,ol{ margin:0; padding:0; }
+[id]{ scroll-margin-top: var(--sob-o-topo); }
+.so-leitor{ position:absolute; width:1px; height:1px; overflow:hidden; clip-path: inset(50%); white-space:nowrap; }
+.junto{ white-space:nowrap; }
+
+/* Teclado: quem navega com Tab pula o menu e enxerga onde está. O contorno
+   antigo era uma sombra clara e fina, que sumia no verde. */
+.pular{
+  position:absolute; left:16px; top:-80px; z-index:100; background: var(--gold-1); color:#20140A;
+  font-weight:700; font-size:14px; padding:12px 18px; border-radius:2px; text-decoration:none;
+}
+.pular:focus{ top:12px; }
+:focus-visible{ outline:2px solid var(--gold-1); outline-offset:3px; border-radius:2px; }
+main:focus{ outline:none; }
+
+.wrap{ max-width: var(--max); margin-inline:auto; padding-inline: clamp(20px,6vw,64px); position:relative; }
+.eyebrow{ font-size:12.5px; letter-spacing:.26em; text-transform:uppercase; color: var(--gold-1); font-weight:600; display:flex; align-items:center; gap:10px; }
+.eyebrow::before{ content:""; width:8px; height:8px; border-radius:50%; background: var(--red); display:inline-block; flex:none; }
+
+.btn{
+  font-family: var(--sans); font-weight:700; font-size:13.5px; letter-spacing:.03em; padding:14px 30px; border-radius:2px; min-height:48px;
+  display:inline-flex; align-items:center; justify-content:center; gap:10px; text-decoration:none; border:1px solid transparent; text-transform:uppercase; text-align:center;
+  transition: filter .3s var(--ease), transform .3s var(--ease), background .3s var(--ease), border-color .3s var(--ease), color .3s var(--ease), box-shadow .3s var(--ease);
+}
+.btn-gold{ background: linear-gradient(135deg, var(--gold-1), var(--gold-3)); color:#20140A; }
+.btn-gold:hover{ filter:brightness(1.08); transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0,0,0,.28); }
+.btn-line{ border-color: var(--gold-3); color: var(--cream); }
+.btn-line:hover{ border-color: var(--gold-1); color: var(--gold-1); transform: translateY(-2px); }
+.link-ouro{ color: var(--gold-1); font-weight:700; font-size:13.5px; letter-spacing:.04em; text-transform:uppercase; text-decoration:none; display:inline-flex; align-items:center; min-height:44px; gap:8px; }
+.link-ouro::after{ content:"›"; font-size:18px; line-height:1; transition: transform .2s var(--ease); }
+.link-ouro:hover{ color: var(--cream); }
+.link-ouro:hover::after{ transform: translateX(3px); }
+
+/* As luzes do fundo ficam numa camada recortada. Soltas, a de 560px alargava
+   a página no celular; e esconder a sobra com overflow no <html> criava uma
+   segunda barra de rolagem. */
+.fundo{ position:absolute; inset:0; overflow:hidden; pointer-events:none; z-index:0; }
+.glow{ position:absolute; border-radius:50%; pointer-events:none; background: radial-gradient(circle, rgba(156,111,70,.4) 0%, rgba(156,111,70,0) 70%); }
+.glow.um{ width:560px; height:560px; top:-220px; right:-160px; }
+.glow.dois{ width:420px; height:420px; top:920px; left:-180px; opacity:.16; }
+main, footer{ position:relative; z-index:1; }
+
+/* ---------- Topo ---------- */
+header{ position:fixed; top:0; left:0; right:0; z-index:50; padding-block:18px; transition: background .4s var(--ease), padding .4s var(--ease), border-color .4s var(--ease); border-bottom:1px solid transparent; }
+header.scrolled, header.menu-aberto{ background: rgba(15,33,22,.97); border-color: var(--line); }
+header.scrolled{ padding-block:10px; }
+header .row{ display:flex; align-items:center; justify-content:space-between; gap:24px; }
+.brand{ display:flex; align-items:center; min-height:44px; text-decoration:none; flex:none; }
+.brand img{ height:46px; width:auto; }
+.menu{ display:flex; align-items:center; gap:24px; }
+.menu a{ font-size:12.5px; letter-spacing:.1em; text-transform:uppercase; text-decoration:none; color:#D9E2DA; padding-block:12px; }
+.menu a:hover, .menu a[aria-current]{ color: var(--gold-1); }
+.header-cta{ display:flex; align-items:center; gap:12px; }
+.header-cta .btn{ white-space:nowrap; padding:10px 14px; font-size:12.5px; min-height:44px; }
+.header-social{
+  width:44px; height:44px; border-radius:50%; border:1px solid var(--gold-3); flex:none;
+  display:flex; align-items:center; justify-content:center; color: var(--gold-1);
+  transition: border-color .3s var(--ease), background .3s var(--ease), color .3s var(--ease);
+}
+.header-social:hover{ border-color: var(--gold-1); background: var(--ink-3); color: var(--cream); }
+.header-social svg{ width:17px; height:17px; }
+.menu-toggle{
+  display:none; align-items:center; gap:10px; min-height:44px; padding:0 14px; background:none; border:1px solid var(--gold-3); border-radius:2px; cursor:pointer; flex:none;
+  color: var(--cream); font-family: var(--sans); font-size:12.5px; font-weight:700; letter-spacing:.1em; text-transform:uppercase;
+}
+.menu-toggle .tracos{ display:flex; flex-direction:column; gap:5px; }
+.menu-toggle .tracos span{ display:block; width:18px; height:1.5px; background: var(--gold-1); transition: transform .25s, opacity .25s; }
+.menu-toggle[aria-expanded="true"] .tracos span:nth-child(1){ transform: translateY(6.5px) rotate(45deg); }
+.menu-toggle[aria-expanded="true"] .tracos span:nth-child(2){ opacity:0; }
+.menu-toggle[aria-expanded="true"] .tracos span:nth-child(3){ transform: translateY(-6.5px) rotate(-45deg); }
+.mobile-menu{ display:none; }
+
+/* Entre 1180 e 1400px o menu inteiro não cabe ao lado dos quatro botões: sai o
+   "Área da Equipe" (que continua no rodapé) e os itens se aproximam. Abaixo
+   de 1180px o topo vira o menu recolhível. */
+@media (max-width: 1400px){
+  .header-cta .so-largo{ display:none; }
+  .menu{ gap:20px; }
+}
+@media (max-width: 1180px){
+  .menu{ display:none; }
+  .header-cta{ display:none; }
+  .menu-toggle{ display:inline-flex; }
+  .mobile-menu{
+    display:flex; flex-direction:column; max-height:0; overflow:hidden; visibility:hidden;
+    background: var(--ink-2); border-top:1px solid transparent; transition: max-height .3s ease, visibility 0s .3s;
+  }
+  .mobile-menu.open{ max-height:calc(100vh - 70px); overflow-y:auto; visibility:visible; border-top-color: var(--line); transition: max-height .3s ease, visibility 0s; }
+  .mobile-menu a{
+    padding: 15px clamp(20px,6vw,64px); font-size:14px; letter-spacing:.06em; text-transform:uppercase;
+    text-decoration:none; color:#D9E2DA; border-bottom:1px solid var(--line); display:flex; align-items:center; gap:12px; min-height:48px;
+  }
+  .mobile-menu a[aria-current]{ color: var(--gold-1); }
+  .mobile-menu a svg{ width:18px; height:18px; flex:none; }
+  .mobile-menu a.btn{ margin: 14px clamp(20px,6vw,64px); justify-content:center; border-bottom:none; color:#20140A; }
+}
+
+/* ---------- Seções ---------- */
+/* Respiro entre uma seção e outra: no máximo 120px somando as duas (antes
+   chegava a 230px e a página parecia ter buracos). */
+section{ padding-block: clamp(40px,4.4vw,60px); position:relative; }
+.section-head{ display:flex; justify-content:space-between; align-items:flex-end; gap:24px 32px; flex-wrap:wrap; }
+.section-head h2{ font-size: clamp(31px,4.2vw,50px); line-height:1.05; margin-top:14px; max-width:18ch; }
+.section-head p{ max-width:42ch; color: var(--texto); font-size:15.5px; }
+.faixa{ background: var(--ink-2); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+
+/* ---------- Início: abertura ---------- */
+.hero{ padding-block: clamp(120px,15vw,168px) clamp(44px,6vw,72px); }
+.hero-grid{ display:grid; grid-template-columns: 1.2fr .8fr; gap: clamp(32px,6vw,72px); align-items:center; }
+.hero h1{ font-size: clamp(42px,7vw,96px); line-height:0.98; letter-spacing:-.01em; margin-top:20px; }
+.hero h1 em{ font-style: italic; color: var(--gold-1); font-weight:600; }
+.hero-sub{ margin-top:24px; max-width:50ch; font-size: clamp(16px,1.5vw,18px); color: var(--texto); }
+.hero-actions{ display:flex; gap:18px; margin-top:32px; flex-wrap:wrap; }
+.hero-seal{ position:relative; display:flex; justify-content:center; }
+.hero-seal::before{
+  content:""; position:absolute; inset:-6%; z-index:0; border-radius:50%;
+  background: radial-gradient(closest-side, rgba(198,156,116,.20), transparent 72%); filter: blur(6px);
+}
+.hero-seal img{ position:relative; z-index:1; width:100%; height:auto; max-width: clamp(300px, 26vw, 440px); margin-inline:auto; }
+
+/* Os sócios logo na abertura: quem chega quer saber quem vai cuidar do caso. */
+.hero-socios{ list-style:none; display:flex; flex-wrap:wrap; gap:14px 28px; margin-top:34px; padding-top:24px; border-top:1px solid var(--line); max-width:640px; }
+.hero-socios a{ display:flex; align-items:center; gap:14px; text-decoration:none; min-height:56px; }
+.hero-socios img, .hero-socios .monograma{ width:56px; height:56px; border-radius:50%; border:1px solid var(--gold-3); flex:none; object-fit:cover; }
+.monograma{ display:flex; align-items:center; justify-content:center; background: var(--ink-2); font-family: var(--display); font-weight:600; font-size:21px; color: var(--gold-1); letter-spacing:.02em; }
+.hero-socios b{ display:block; font-family: var(--display); font-weight:600; font-size:18.5px; line-height:1.2; color: var(--cream); }
+.hero-socios small{ display:block; font-size:12.5px; letter-spacing:.08em; text-transform:uppercase; color: var(--muted); margin-top:3px; }
+.hero-socios a:hover b{ color: var(--gold-1); }
+
+/* A entrada animada só existe para quem não pediu menos movimento, e o texto
+   nunca depende dela para aparecer: antes o título nascia invisível e, se a
+   animação não rodasse, ficava assim. */
+@media (prefers-reduced-motion: no-preference){
+  .hero h1, .hero-sub, .hero-actions, .hero-socios, .hero-seal{ animation: rise .7s var(--ease) both; }
+  .hero-sub{ animation-delay:.12s; } .hero-actions{ animation-delay:.2s; } .hero-socios{ animation-delay:.28s; } .hero-seal{ animation-delay:.1s; }
+}
+@keyframes rise{ from{ opacity:0; transform: translateY(14px);} to{ opacity:1; transform:none; } }
+
+/* ---------- Letreiro das áreas ---------- */
+.marquee{ border-top:1px solid var(--line); border-bottom:1px solid var(--line); position:relative; z-index:1; background: var(--ink-2); display:flex; align-items:center; }
+/* As pontas somem aos poucos em vez de cortar a palavra na borda da tela. */
+.marquee-janela{ overflow:hidden; flex:1; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
+.marquee-track{ display:flex; width:max-content; animation: scroll 48s linear infinite; }
+.marquee:hover .marquee-track, .marquee:focus-within .marquee-track, .marquee.parado .marquee-track{ animation-play-state: paused; }
+.marquee-track a{
+  font-family: var(--display); font-style:normal; font-weight:600; font-size: clamp(19px,2.4vw,28px); color: var(--gold-1);
+  padding-block:18px; padding-inline:26px; white-space:nowrap; text-decoration:none; transition: color .2s;
+}
+.marquee-track a:hover{ color: var(--cream); }
+.marquee-track a::after{ content:""; display:inline-block; width:1px; height:16px; background: var(--gold-3); margin-left:26px; vertical-align:middle; }
+.marquee-pausa{
+  flex:none; width:44px; height:44px; margin-inline:6px clamp(12px,3vw,24px); border-radius:50%; border:1px solid var(--gold-3); background: var(--ink);
+  color: var(--gold-1); cursor:pointer; display:flex; align-items:center; justify-content:center;
+}
+.marquee-pausa:hover{ border-color: var(--gold-1); }
+.marquee-pausa svg{ width:14px; height:14px; }
+.marquee-pausa .tocar{ display:none; }
+.marquee.parado .marquee-pausa .tocar{ display:block; }
+.marquee.parado .marquee-pausa .pausar{ display:none; }
+@keyframes scroll{ from{ transform: translateX(0);} to{ transform: translateX(-50%);} }
+/* Menos movimento: o letreiro vira uma lista parada, sem repetição nem botão. */
+@media (prefers-reduced-motion: reduce){
+  .marquee-janela{ -webkit-mask-image:none; mask-image:none; }
+  .marquee-track{ animation:none; width:auto; flex-wrap:wrap; justify-content:center; }
+  .marquee-track a[aria-hidden]{ display:none; }
+  .marquee-pausa{ display:none; }
+}
+
+/* ---------- Início: cartões das áreas ---------- */
+/* Cinco cartões da mesma altura, com o rodapé de cada um na mesma linha.
+   Antes o 2º e o 4º desciam 20px de propósito e o 5º ocupava a linha inteira. */
+.areas-flow{ list-style:none; display:grid; grid-template-columns: repeat(5, minmax(0,1fr)); gap:18px; margin-top:44px; }
+.area-chip{
+  background: var(--ink-2); border:1px solid var(--line); border-bottom:3px solid var(--gold-4);
+  border-radius:4px; padding: 28px 24px 18px; display:flex; flex-direction:column; gap:14px;
+  transition: border-color .3s, background .3s;
+}
+.area-chip:hover{ border-bottom-color: var(--red); background: var(--ink-3); }
+.area-chip .num{ width:34px; height:34px; border-radius:50%; border:1px solid var(--gold-3); color: var(--gold-1); font-family: var(--display); font-weight:600; font-size:14px; display:flex; align-items:center; justify-content:center; }
+.area-chip h3{ font-size:23px; }
+.area-chip p{ font-size:14.5px; color:#C9D2CA; line-height:1.6; }
+.area-chip .acoes{ margin-top:auto; padding-top:10px; border-top:1px solid var(--line); display:flex; flex-direction:column; }
+.area-chip .acoes a{ font-size:12.5px; letter-spacing:.05em; }
+.area-chip .acoes a + a{ color:#D9E2DA; }
+.centro{ margin-top:36px; display:flex; justify-content:center; }
+@media (max-width: 1280px){
+  .areas-flow{ grid-template-columns: repeat(6, minmax(0,1fr)); }
+  .areas-flow > li{ grid-column: span 2; }
+  .areas-flow > li:nth-child(4), .areas-flow > li:nth-child(5){ grid-column: span 3; }
+}
+.areas-flow > li{ display:flex; }
+.areas-flow > li > .area-chip{ flex:1; }
+
+/* ---------- Faixa da calculadora ---------- */
+.calc-cta{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:20px 32px; background: var(--ink-3); border:1px solid var(--gold-3); border-radius:4px; padding: clamp(22px,3vw,34px); }
+.calc-cta h2, .calc-cta h3{ font-family: var(--display); font-size: clamp(25px,2.8vw,34px); line-height:1.12; margin-top:10px; }
+.calc-cta p{ margin-top:10px; color:#D0D9D1; max-width:58ch; font-size:15.5px; }
+.tab-panel .calc-cta{ margin-top:36px; }
+.tab-panel .calc-cta h3{ margin-top:0; }
+
+/* ---------- Como funciona ---------- */
+.passos{ list-style:none; display:grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap:1px; background: var(--line); border:1px solid var(--line); margin-top:40px; counter-reset: passo; }
+.passos li{ background: var(--ink); padding: 26px 24px 16px; display:flex; flex-direction:column; gap:10px; counter-increment: passo; }
+.faixa .passos li{ background: var(--ink-2); }
+.passos li::before{ content: "0" counter(passo); font-family: var(--display); font-weight:600; font-size:34px; line-height:1; color: var(--gold-2); }
+.passos h3{ font-size:22px; }
+.passos p{ font-size:14.5px; color:#C9D2CA; line-height:1.6; }
+.passos .link-ouro{ margin-top:auto; font-size:12.5px; }
+
+/* ---------- O escritório ---------- */
+.escritorio-grid{ display:grid; grid-template-columns: 1.05fr .95fr; gap: clamp(28px,5vw,72px); align-items:start; margin-top:36px; }
+.escritorio-grid blockquote{ font-family: var(--display); font-style:italic; font-weight:500; font-size: clamp(24px,2.8vw,34px); line-height:1.36; margin:0; color: var(--cream); }
+.escritorio-grid blockquote em{ color: var(--gold-1); font-style:italic; }
+.stat-strip{ display:flex; flex-direction:column; border-top:1px solid var(--line); margin-top:32px; }
+.stat{ display:flex; justify-content:space-between; align-items:baseline; gap:16px; padding-block:16px; border-bottom:1px solid var(--line); }
+.stat .label{ font-size:12.5px; letter-spacing:.1em; text-transform:uppercase; color: var(--muted); }
+.stat .value{ font-family: var(--display); font-weight:600; font-size:21px; color: var(--gold-1); text-align:right; }
+.socios{ list-style:none; display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap:18px; }
+.socio{ background: var(--ink-2); border:1px solid var(--line); border-radius:4px; overflow:hidden; display:flex; flex-direction:column; height:100%; }
+.socio .retrato{ aspect-ratio: 4 / 5; background: var(--ink-3); display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.socio .retrato img.foto{ width:100%; height:100%; object-fit:cover; object-position:50% 18%; }
+.socio .retrato img.brasao{ width:46%; height:auto; opacity:.9; }
+.socio .dados{ padding:18px 20px 12px; display:flex; flex-direction:column; flex:1; }
+.socio h3{ font-size:21px; line-height:1.2; }
+.socio .oab{ font-size:12.5px; letter-spacing:.08em; text-transform:uppercase; color: var(--muted); margin-top:6px; }
+.socio .link-ouro{ margin-top:auto; padding-top:6px; font-size:12.5px; }
+
+/* ---------- Perguntas ---------- */
+.faq{ margin-top:48px; }
+.faq-solta{ margin-top:28px; max-width:980px; }
+.faq-label{ font-family: var(--sans); font-size:12.5px; font-weight:600; letter-spacing:.2em; text-transform:uppercase; color: var(--muted); margin-bottom:6px; }
+.faq-item{ border-bottom:1px solid var(--line); }
+.faq-item summary{
+  cursor:pointer; padding:18px 0; min-height:48px; font-family: var(--display); font-weight:600; font-size: clamp(18px,1.9vw,21px);
+  color: var(--cream); display:flex; justify-content:space-between; align-items:center; gap:20px; list-style:none;
+}
+.faq-item summary::-webkit-details-marker{ display:none; }
+/* O sinal de abrir tinha uns 12px; agora é um alvo de 32px com o + de 26px. */
+.faq-item summary::after{
+  content:"+"; color: var(--gold-1); font-size:26px; line-height:1; font-family: var(--sans); font-weight:400; flex:none;
+  width:32px; height:32px; border:1px solid var(--gold-3); border-radius:50%; display:flex; align-items:center; justify-content:center; transition: transform .2s;
+}
+.faq-item[open] summary::after{ transform: rotate(45deg); }
+.faq-item .answer{ padding-bottom:22px; color:#D0D9D1; font-size:15.5px; line-height:1.75; max-width:72ch; }
+.faq-item .answer a{ color: var(--gold-1); }
+
+/* ---------- Contato ---------- */
+.contact-section{ background: var(--ink-2); border-top:1px solid var(--line); }
+.contact-grid{ display:grid; grid-template-columns: 1.05fr .95fr; gap: clamp(32px,6vw,72px); align-items:start; }
+.contact-grid h2{ font-size: clamp(29px,3.8vw,42px); max-width:14ch; margin-top:16px; }
+.contact-list{ margin-top:34px; display:flex; flex-direction:column; gap:18px; }
+.contact-row{ display:flex; justify-content:space-between; align-items:center; gap:16px; border-bottom:1px solid var(--line); padding-bottom:16px; }
+.contact-row .label{ font-size:12.5px; letter-spacing:.12em; text-transform:uppercase; color: var(--muted); flex:none; }
+.contact-row .value{ font-size:15.5px; text-align:right; }
+.contact-row .value a{ text-decoration:none; display:inline-flex; align-items:center; min-height:44px; }
+.contact-row .value a:hover{ color: var(--gold-1); }
+.contact-card{ background: var(--ink); border:1px solid var(--line); border-radius:4px; padding: clamp(24px,3vw,38px); }
+.contact-card h3{ font-size:23px; margin-bottom:12px; }
+.contact-card p{ color:#D0D9D1; font-size:15px; margin-bottom:22px; }
+.contact-card .btn{ width:100%; margin-bottom:12px; }
+.caminhos{ margin-top:8px; padding-top:18px; border-top:1px solid var(--line); font-size:14.5px; color:#D0D9D1; }
+.caminhos a{ color: var(--gold-1); }
+
+/* ---------- Páginas internas ---------- */
+.page-hero{ padding-block: clamp(120px,15vw,160px) clamp(28px,4vw,44px); }
+.page-hero h1{ font-size: clamp(38px,6vw,72px); line-height:1.02; max-width:16ch; margin-top:18px; }
+.page-hero .lead{ margin-top:22px; max-width:62ch; font-size: clamp(16px,1.5vw,18px); color: var(--texto); }
+.page-hero .hero-actions{ margin-top:28px; }
+.trilha{ font-size:13px; color: var(--muted); margin-bottom:18px; display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+.trilha a{ color: var(--muted); text-decoration:none; min-height:44px; min-width:44px; display:inline-flex; align-items:center; }
+.trilha a:hover{ color: var(--gold-1); }
+
+/* Abas da Atuação. Sem script, todos os painéis aparecem um embaixo do outro. */
+.tabs{ display:flex; flex-wrap:wrap; gap:12px; margin-top:32px; }
+.tab-btn{
+  font-family: var(--sans); font-size:12.5px; letter-spacing:.08em; text-transform:uppercase; font-weight:700; white-space:nowrap;
+  cursor:pointer; background:none; color: var(--gold-1); border:1px solid var(--gold-3); border-radius:999px; padding:0 24px; min-height:44px;
+  transition: background .3s var(--ease), color .3s var(--ease), border-color .3s var(--ease);
+}
+.tab-btn:hover{ border-color: var(--gold-1); }
+.tab-btn[aria-selected="true"]{ background: linear-gradient(135deg, var(--gold-1), var(--gold-3)); color:#20140A; border-color: transparent; }
+.tab-panels{ border-top:1px solid var(--line); padding-top: clamp(32px,5vw,52px); }
+.tab-panel + .tab-panel{ margin-top:72px; }
+.com-abas .tab-panel + .tab-panel{ margin-top:0; }
+.tab-panel[hidden]{ display:none; }
+@media (prefers-reduced-motion: no-preference){
+  .tab-panel.entrando{ animation: aparece .35s var(--ease); }
+}
+@keyframes aparece{ from{ opacity:0; } to{ opacity:1; } }
+.area-head{ display:flex; align-items:baseline; gap:20px; }
+.area-head .num{ font-family: var(--display); font-weight:600; font-size: clamp(30px,3.6vw,44px); color: var(--gold-2); }
+.area-head h2{ font-size: clamp(28px,3.6vw,44px); }
+.area-intro{ margin-top:16px; max-width:70ch; color: var(--texto); font-size:16px; }
+.area-acoes{ display:flex; flex-wrap:wrap; gap:14px 22px; align-items:center; margin-top:24px; }
+.topic-grid{ display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1px; background: var(--line); margin-top:36px; border:1px solid var(--line); }
+.topic{ background: var(--ink); padding: 24px 26px; }
+/* Número ímpar de quadros: o último ocupa a linha inteira, em vez de sobrar um quadro vazio ao lado. */
+.topic-grid > .topic:last-child:nth-child(odd){ grid-column: 1 / -1; }
+.topic h3{ font-family: var(--sans); font-weight:700; font-size:14.5px; letter-spacing:.02em; color: var(--gold-1); text-transform:uppercase; }
+.topic p{ margin-top:10px; font-size:15px; color:#C9D2CA; line-height:1.65; }
+.topic.situacao h3{ font-family: var(--display); font-weight:600; font-size:21px; letter-spacing:0; text-transform:none; color: var(--cream); line-height:1.25; }
+
+.duas{ display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: clamp(24px,4vw,56px); margin-top:32px; }
+.bloco h3{ font-size:25px; }
+.lista-ouro{ list-style:none; margin-top:16px; display:flex; flex-direction:column; }
+.lista-ouro li{ padding:12px 0 12px 26px; border-bottom:1px solid var(--line); position:relative; color:#D0D9D1; font-size:15.5px; }
+.lista-ouro li::before{ content:""; position:absolute; left:2px; top:22px; width:8px; height:8px; border-radius:50%; border:1px solid var(--gold-2); }
+ol.lista-ouro{ counter-reset: item; }
+ol.lista-ouro li{ counter-increment:item; padding-left:38px; }
+ol.lista-ouro li::before{ content: counter(item); border:none; top:12px; left:0; width:auto; height:auto; font-family: var(--display); font-weight:600; font-size:22px; line-height:1.2; color: var(--gold-2); }
+.nota{ margin-top:18px; font-size:14px; color: var(--muted); max-width:70ch; }
+.alerta{ margin-top:28px; border:1px solid var(--gold-3); border-left:4px solid var(--red); border-radius:4px; background: var(--ink-3); padding: clamp(18px,2.4vw,26px); display:flex; flex-wrap:wrap; gap:16px 28px; align-items:center; justify-content:space-between; }
+.alerta h2{ font-size: clamp(23px,2.4vw,29px); }
+.alerta p{ margin-top:8px; color:#D0D9D1; max-width:60ch; font-size:15.5px; }
+.quem{ display:grid; grid-template-columns: minmax(0,300px) minmax(0,1fr); gap: clamp(20px,4vw,48px); align-items:center; margin-top:32px; }
+.quem .texto-quem p{ color:#D0D9D1; margin-top:12px; max-width:60ch; }
+.quem .texto-quem h3{ font-size:27px; }
+.artigos-da-area{ list-style:none; display:grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap:18px; margin-top:28px; }
+.artigos-da-area:empty{ display:none; }
+.artigos-da-area a{ display:flex; flex-direction:column; gap:10px; height:100%; text-decoration:none; background: var(--ink-2); border:1px solid var(--line); border-radius:4px; padding:22px; transition: border-color .2s; }
+.artigos-da-area a:hover{ border-color: var(--gold-2); }
+.artigos-da-area small{ font-size:12.5px; letter-spacing:.14em; text-transform:uppercase; color: var(--gold-1); font-weight:600; }
+.artigos-da-area b{ font-family: var(--display); font-size:22px; line-height:1.2; font-weight:600; }
+.artigos-da-area span{ font-size:14.5px; color:#C9D2CA; line-height:1.55; }
+
+.cta-band{ padding-block: clamp(48px,7vw,80px); background: var(--ink-2); border-top:1px solid var(--line); text-align:center; }
+.cta-band h2{ font-size: clamp(28px,3.6vw,42px); max-width:22ch; margin-inline:auto; }
+.cta-band p{ margin-top:14px; color: var(--texto); }
+.cta-band .actions{ display:flex; justify-content:center; gap:18px; margin-top:28px; flex-wrap:wrap; }
+
+/* ---------- Equipe ---------- */
+.partner{ display:grid; grid-template-columns: .42fr .58fr; gap: clamp(32px,6vw,80px); align-items:start; padding-block: clamp(36px,5vw,60px); border-top:1px solid var(--line); }
+.avatar{ aspect-ratio: 4 / 5; border:1px solid var(--line); border-radius:6px; background: var(--ink-2); overflow:hidden; }
+.avatar img{ width:100%; height:100%; object-fit:cover; object-position:50% 18%; }
+/* Sócia ainda sem retrato: um quadro pequeno com o brasão, e não um retângulo
+   do tamanho de uma foto dizendo que a foto falta. */
+.partner.sem-foto{ grid-template-columns: minmax(0,200px) minmax(0,1fr); align-items:center; }
+.partner.sem-foto .avatar{ aspect-ratio:1; display:flex; align-items:center; justify-content:center; }
+.partner.sem-foto .avatar img{ width:56%; height:auto; object-fit:contain; }
+.partner-body h2{ font-size: clamp(28px,3.4vw,42px); margin-top:6px; }
+.partner-body .role{ font-family: var(--display); font-style:italic; font-size: clamp(18px,2vw,22px); color: var(--gold-1); margin-top:10px; }
+.partner-body .oab{ margin-top:14px; font-size:12.5px; letter-spacing:.08em; text-transform:uppercase; color: var(--muted); }
+.partner-body .bio{ margin-top:22px; display:flex; flex-direction:column; gap:14px; max-width:64ch; }
+.partner-body .bio p{ color:#D0D9D1; font-size:16px; }
+
+/* ---------- Página não encontrada ---------- */
+.perdida{ min-height:72vh; display:flex; align-items:center; }
+.perdida .numero{ font-family: var(--display); font-weight:600; font-size: clamp(72px,12vw,150px); line-height:.9; color: var(--gold-2); }
+.perdida ul{ list-style:none; display:flex; flex-wrap:wrap; gap:6px 26px; margin-top:22px; }
+
+/* ---------- Rodapé ---------- */
+footer{ padding-block: 34px; border-top:1px solid var(--line); }
+.footer-row{ display:grid; grid-template-columns: minmax(0,1fr) auto; gap:22px 40px; align-items:center; }
+.footer-links{ display:flex; flex-wrap:wrap; gap:0 22px; grid-column:1; }
+.footer-links a{ font-size:12.5px; text-decoration:none; color:#D9E2DA; letter-spacing:.05em; text-transform:uppercase; min-height:44px; display:inline-flex; align-items:center; }
+.footer-links a:hover{ color: var(--gold-1); }
+.footer-social{ display:flex; gap:10px; grid-column:2; justify-self:end; }
+.footer-social a{
+  width:44px; height:44px; border-radius:50%; border:1px solid var(--gold-3);
+  display:flex; align-items:center; justify-content:center; color: var(--gold-1);
+  transition: border-color .3s var(--ease), background .3s var(--ease), color .3s var(--ease);
+}
+.footer-social a:hover{ border-color: var(--gold-1); background: var(--ink-3); color: var(--cream); }
+.footer-social svg{ width:17px; height:17px; }
+.footer-brand{ display:flex; align-items:center; gap:14px; grid-column:1 / -1; padding-top:20px; border-top:1px solid var(--line); }
+.footer-brand img{ height:38px; width:auto; flex:none; }
+.footer-note{ font-size:12.5px; color: var(--muted); line-height:1.7; }
+
+/* ---------- WhatsApp sempre à mão ---------- */
+.whatsapp-float{
+  position:fixed; right: clamp(16px,3vw,28px); bottom: clamp(16px,3vw,28px); z-index:60;
+  width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+  background: linear-gradient(135deg, var(--gold-1), var(--gold-3)); box-shadow: 0 8px 24px rgba(0,0,0,.35); transition: transform .2s;
+}
+.whatsapp-float:hover{ transform: scale(1.06); }
+.whatsapp-float svg{ width:32px; height:32px; }
+/* No celular, uma barra fixa com os dois caminhos mais curtos: ligar e
+   WhatsApp. Ela substitui o botão redondo, que cobria o fim das linhas. */
+.barra-contato{ display:none; }
+@media (max-width: 760px){
+  .whatsapp-float{ display:none; }
+  .barra-contato{
+    display:grid; grid-template-columns:1fr 1fr; position:fixed; left:0; right:0; bottom:0; z-index:60;
+    background: rgba(15,33,22,.98); border-top:1px solid var(--gold-3); padding-bottom: env(safe-area-inset-bottom);
+  }
+  .barra-contato a{ display:flex; align-items:center; justify-content:center; gap:10px; min-height:56px; text-decoration:none; font-weight:700; font-size:13.5px; letter-spacing:.06em; text-transform:uppercase; color: var(--cream); }
+  .barra-contato a + a{ background: linear-gradient(135deg, var(--gold-1), var(--gold-3)); color:#20140A; }
+  .barra-contato svg{ width:20px; height:20px; flex:none; }
+  body{ padding-bottom: calc(56px + env(safe-area-inset-bottom)); }
+}
+
+/* ---------- Telas menores ---------- */
+@media (max-width: 1080px){
+  .passos{ grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .artigos-da-area{ grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (max-width: 900px){
+  :root{ --sob-o-topo:88px; }
+  header .wrap{ padding-inline: 16px; }
+  .brand img{ height:36px; }
+  .hero-grid{ grid-template-columns:1fr; gap:16px; }
+  .hero-seal{ order:-1; }
+  .hero-seal img{ max-width:130px; }
+  .areas-flow{ grid-template-columns:1fr; }
+  .areas-flow > li, .areas-flow > li:nth-child(4), .areas-flow > li:nth-child(5){ grid-column:auto; }
+  .escritorio-grid, .contact-grid, .duas, .quem{ grid-template-columns:1fr; }
+  .topic-grid{ grid-template-columns:1fr; }
+  .partner, .partner.sem-foto{ grid-template-columns:1fr; }
+  .partner .avatar{ max-width:300px; }
+  .partner.sem-foto .avatar{ max-width:150px; }
+  .quem .socio{ max-width:300px; }
+  .contact-row{ flex-direction:column; align-items:flex-start; gap:0; }
+  .contact-row .value{ text-align:left; }
+  .footer-row{ grid-template-columns:1fr; }
+  .footer-social{ grid-column:1; justify-self:start; }
+  .footer-brand{ align-items:flex-start; }
+  /* As abas rolam de lado numa linha só, em vez de virar três linhas de botões. */
+  .tabs{ flex-wrap:nowrap; overflow-x:auto; margin-inline: calc(-1 * clamp(20px,6vw,64px)); padding: 4px clamp(20px,6vw,64px) 10px; scrollbar-width:thin; }
+  .tab-btn{ flex:none; }
+}
+@media (max-width: 620px){
+  .passos, .artigos-da-area, .socios{ grid-template-columns:1fr; }
+  .socios .socio{ flex-direction:row; }
+  .socios .socio .retrato{ width:38%; flex:none; aspect-ratio:auto; min-height:150px; }
+  /* Em linha, a moldura não tem altura própria: a foto se estica por ela (com height:100% ela sumia). */
+  .socios .socio .retrato{ position:relative; }
+  .socios .socio .retrato img.foto{ position:absolute; inset:0; }
+  .hero-actions .btn, .cta-band .actions .btn, .area-acoes .btn, .calc-cta .btn, .alerta .btn{ width:100%; }
+  .stat{ flex-direction:column; align-items:flex-start; gap:2px; }
+  .stat .value{ text-align:left; }
+}
+
+/* Quem pediu menos movimento ao aparelho não recebe transição nem rolagem animada. */
+@media (prefers-reduced-motion: reduce){
+  html{ scroll-behavior:auto; }
+  *, *::before, *::after{ transition:none !important; animation:none !important; }
+}

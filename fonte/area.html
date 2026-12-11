@@ -1,0 +1,100 @@
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="trilha" aria-label="Você está em"><a href="/">Início</a><span aria-hidden="true">›</span><a href="/atuacao.html">Atuação</a><span aria-hidden="true">›</span><span>{{nome_completo}}</span></nav>
+    <div class="eyebrow">Atuação · {{nome}}</div>
+    <h1>{{nome_completo}}</h1>
+    <p class="lead">{{chamada}}</p>
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="{{wa_da_area}}" data-area="{{chave}}" target="_blank" rel="noopener">Falar sobre um caso de {{nome_completo}}</a>
+{{botao_da_calculadora}}
+    </div>
+{{alerta}}
+  </div>
+</section>
+
+<section id="o-que-fazemos">
+  <div class="wrap">
+    <div class="eyebrow">O que fazemos nesta área</div>
+    <h2 style="font-size: clamp(29px,3.8vw,44px); margin-top:14px;">Situações em que o escritório atua.</h2>
+    <div class="topic-grid">
+{{situacoes}}
+    </div>
+  </div>
+</section>
+
+<section class="faixa" id="o-que-trazer">
+  <div class="wrap">
+    <div class="eyebrow">Antes da primeira conversa</div>
+    <h2 style="font-size: clamp(29px,3.8vw,44px); margin-top:14px;">O que trazer e o que esperar.</h2>
+    <div class="duas">
+      <div class="bloco">
+        <h3>O que trazer</h3>
+        <ul class="lista-ouro">
+{{trazer}}
+        </ul>
+        <p class="nota">Não tem tudo? Venha com o que tiver: a equipe orienta como conseguir o restante.</p>
+      </div>
+      <div class="bloco">
+        <h3>O que esperar</h3>
+        <ol class="lista-ouro">
+{{esperar}}
+        </ol>
+      </div>
+    </div>
+    <p class="nota">{{nota}}</p>
+  </div>
+</section>
+
+<section id="quem-atua">
+  <div class="wrap">
+    <div class="eyebrow">Quem atua nesta área</div>
+    <div class="quem">
+      <div class="socio">
+        <div class="retrato"><img class="foto" src="/assets/team-miguel-560.webp" width="560" height="839" loading="lazy" decoding="async" alt="Miguel Victor Carvalho Lobato no escritório"></div>
+      </div>
+      <div class="texto-quem">
+        <h3>Miguel Victor Carvalho Lobato</h3>
+        <div class="oab" style="font-size:12.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-top:6px;">Sócio · OAB/MA nº 28.210</div>
+        <p>Atua nas frentes trabalhista, previdenciária e criminal do escritório. O caso é acompanhado pela mesma equipe, do primeiro atendimento ao fim do processo.</p>
+        <a class="link-ouro" href="/equipe.html">Conhecer a equipe do escritório</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faixa" id="artigos-da-area">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Para ler com calma</div>
+        <h2>Artigos de {{nome_completo}}.</h2>
+      </div>
+      <p>Textos curtos sobre as dúvidas que mais chegam ao escritório nesta área. Informação geral: cada caso tem detalhes próprios.</p>
+    </div>
+    <ul class="artigos-da-area" data-artigos-da-area="{{chave}}"></ul>
+    <div class="area-acoes">
+      <a class="btn btn-line" href="/artigos/?area={{chave}}">Ver todos os artigos de {{nome_completo}}</a>
+    </div>
+  </div>
+</section>
+
+<section id="perguntas">
+  <div class="wrap">
+    <div class="eyebrow">Perguntas frequentes</div>
+    <h2 style="font-size: clamp(29px,3.8vw,44px); margin-top:14px;">Dúvidas de {{nome_completo}}.</h2>
+    <div class="faq-solta">
+{{perguntas}}
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>Quer conversar sobre o seu caso?</h2>
+    <p>O atendimento é presencial, em São Luís, ou online. A mensagem já chega dizendo que o assunto é {{nome_completo}}.</p>
+    <div class="actions">
+      <a class="btn btn-gold" href="{{wa_da_area}}" data-area="{{chave}}" target="_blank" rel="noopener">Conversar no WhatsApp</a>
+      <a class="btn btn-line" href="/atuacao.html">Ver as outras áreas</a>
+    </div>
+  </div>
+</section>

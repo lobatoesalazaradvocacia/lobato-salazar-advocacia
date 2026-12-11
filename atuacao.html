@@ -1,487 +1,306 @@
 <!doctype html>
+<!-- Página montada por montar.py a partir da pasta fonte/. Não edite este arquivo:
+     mude em fonte/ e rode "python3 montar.py" (veja o LEIA-ME). -->
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8" />
+<meta charset="UTF-8">
 <title>Áreas de Atuação · Lobato &amp; Salazar Advocacia</title>
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="description" content="Conheça as áreas de atuação da Lobato & Salazar Advocacia: Trabalhista, Previdenciário, Cível, Família e Criminal, com respostas para as principais dúvidas de cada uma.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Áreas de atuação da Lobato &amp; Salazar Advocacia em São Luís, MA: Trabalhista, Previdenciário, Cível, Família e Criminal, com perguntas frequentes de cada uma.">
 <link rel="canonical" href="https://lobatoesalazar.cloud/atuacao.html">
 <meta name="theme-color" content="#0F2116">
-<link rel="manifest" href="manifest.json">
+
+<link rel="manifest" href="/manifest.json">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Lobato & Salazar Advocacia">
+<meta property="og:site_name" content="Lobato &amp; Salazar Advocacia">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Áreas de Atuação · Lobato & Salazar Advocacia">
-<meta property="og:description" content="Conheça as áreas de atuação da Lobato & Salazar Advocacia: Trabalhista, Previdenciário, Cível, Família e Criminal, com respostas para as principais dúvidas de cada uma.">
+<meta property="og:title" content="Áreas de Atuação · Lobato &amp; Salazar Advocacia">
+<meta property="og:description" content="Áreas de atuação da Lobato &amp; Salazar Advocacia em São Luís, MA: Trabalhista, Previdenciário, Cível, Família e Criminal, com perguntas frequentes de cada uma.">
 <meta property="og:url" content="https://lobatoesalazar.cloud/atuacao.html">
 <meta property="og:image" content="https://lobatoesalazar.cloud/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Áreas de Atuação · Lobato & Salazar Advocacia">
-<meta name="twitter:description" content="Trabalhista, Previdenciário, Cível, Família e Criminal, com respostas para as principais dúvidas de cada área.">
+<meta name="twitter:title" content="Áreas de Atuação · Lobato &amp; Salazar Advocacia">
+<meta name="twitter:description" content="Áreas de atuação da Lobato &amp; Salazar Advocacia em São Luís, MA: Trabalhista, Previdenciário, Cível, Família e Criminal, com perguntas frequentes de cada uma.">
 <meta name="twitter:image" content="https://lobatoesalazar.cloud/assets/og-image.jpg">
-<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="assets/favicon-16.png" sizes="16x16" type="image/png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --ink:#0F2116;
-    --ink-2:#16301F;
-    --ink-3:#1C3B26;
-    --gold-1:#F5CEA7;
-    --gold-2:#C69C74;
-    --gold-3:#9C6F46;
-    --gold-4:#724116;
-    --red:#D8291E;
-    --cream:#F3ECDA;
-    --muted:#9FB0A2;
-    --line: rgba(198,156,116,.24);
-    --display:'Cormorant Garamond', Georgia, 'Times New Roman', serif;
-    --sans:'Manrope', -apple-system, 'Segoe UI', sans-serif;
-    --max:1680px;
-    --ease: cubic-bezier(.22,.61,.36,1);
-  }
-  *{ box-sizing:border-box; }
-  html{ color-scheme: dark; scroll-behavior:smooth; overflow-x:hidden; }
-  body{
-    margin:0; background: var(--ink); color: var(--cream); font-family: var(--sans);
-    font-size:16px; line-height:1.65; -webkit-font-smoothing:antialiased; overflow-x:hidden; position:relative;
-    opacity:1; transition: opacity .32s var(--ease);
-  }
-  body.page-leaving{ opacity:0; }
-  @media (prefers-reduced-motion: reduce){ body{ transition:none; } }
-  a{ color:inherit; }
-  a:focus-visible, button:focus-visible, summary:focus-visible{
-    outline: none; box-shadow: 0 0 0 3px rgba(245,206,167,.4); border-radius: 2px;
-    transition: box-shadow .3s var(--ease);
-  }
-  img{ max-width:100%; display:block; }
-  h1,h2,h3{ font-family: var(--display); font-weight:600; text-wrap:balance; margin:0; }
-  p{ margin:0; }
-  .wrap{ max-width: var(--max); margin-inline:auto; padding-inline: clamp(20px,6vw,64px); position:relative; }
-  .eyebrow{ font-size:11.5px; letter-spacing:.3em; text-transform:uppercase; color: var(--gold-1); font-weight:600; display:flex; align-items:center; gap:10px; }
-  .eyebrow::before{ content:""; width:8px; height:8px; border-radius:50%; background: var(--red); display:inline-block; }
-
-  .btn{
-    font-family: var(--sans); font-weight:700; font-size:13.5px; letter-spacing:.03em; padding:15px 32px; border-radius:2px;
-    display:inline-flex; align-items:center; gap:10px; text-decoration:none; border:1px solid transparent; text-transform:uppercase;
-    transition: filter .3s var(--ease), transform .3s var(--ease), background .3s var(--ease), border-color .3s var(--ease), color .3s var(--ease), box-shadow .3s var(--ease);
-  }
-  .btn-gold{ background: linear-gradient(135deg, var(--gold-1), var(--gold-3)); color:#20140A; }
-  .btn-gold:hover{ filter:brightness(1.08); transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0,0,0,.28); }
-  .btn-line{ border-color: var(--gold-4); color: var(--cream); }
-  .btn-line:hover{ border-color: var(--gold-1); color: var(--gold-1); transform: translateY(-2px); }
-
-  .glow{ position:absolute; border-radius:50%; pointer-events:none; z-index:0; background: radial-gradient(circle, rgba(156,111,70,.4) 0%, rgba(156,111,70,0) 70%); }
-
-  header{ position:fixed; top:0; left:0; right:0; z-index:50; padding-block:18px; transition: background .4s var(--ease), padding .4s var(--ease), border-color .4s var(--ease); border-bottom:1px solid transparent; }
-  header.scrolled{ background: rgba(15,33,22,.96); padding-block:10px; border-color: var(--line); }
-  header .row{ display:flex; align-items:center; justify-content:space-between; gap:24px; }
-  .header-cta{ display:flex; align-items:center; gap:12px; }
-  .header-social{
-    width:36px; height:36px; border-radius:50%; border:1px solid var(--gold-4); flex:none;
-    display:flex; align-items:center; justify-content:center; color: var(--gold-1);
-    transition: border-color .3s var(--ease), background .3s var(--ease), color .3s var(--ease);
-  }
-  .header-social:hover{ border-color: var(--gold-1); background: var(--ink-3); color: var(--cream); }
-  .header-social svg{ width:16px; height:16px; }
-  .mobile-social{ display:flex !important; align-items:center; gap:12px; }
-  .mobile-social svg{ width:18px; height:18px; flex:none; }
-  .menu-toggle{
-    display:none; flex-direction:column; justify-content:center; gap:5px;
-    width:40px; height:40px; background:none; border:1px solid var(--line); border-radius:2px; cursor:pointer; flex:none;
-  }
-  .menu-toggle span{ display:block; width:18px; height:1.5px; background: var(--gold-1); margin-inline:auto; transition: transform .25s, opacity .25s; }
-  .menu-toggle[aria-expanded="true"] span:nth-child(1){ transform: translateY(6.5px) rotate(45deg); }
-  .menu-toggle[aria-expanded="true"] span:nth-child(2){ opacity:0; }
-  .menu-toggle[aria-expanded="true"] span:nth-child(3){ transform: translateY(-6.5px) rotate(-45deg); }
-  .mobile-menu{ display:none; }
-  .brand{ display:block; text-decoration:none; }
-  .brand img{ height:46px; width:auto; }
-  nav{ display:flex; align-items:center; gap:36px; }
-  nav a{ font-size:12.5px; letter-spacing:.1em; text-transform:uppercase; text-decoration:none; color:#D9E2DA; }
-  nav a:hover, nav a.active{ color: var(--gold-1); }
-
-  .page-hero{ padding-block: clamp(120px,17vw,170px) clamp(48px,7vw,72px); position:relative; z-index:1; }
-  .page-hero h1{ font-size: clamp(38px,6vw,72px); line-height:1.02; max-width:16ch; }
-  .page-hero p{ margin-top:22px; max-width:60ch; font-size: clamp(16px,1.5vw,18px); color:#D3DCD4; }
-
-  .tabs{ display:flex; flex-wrap:wrap; gap:12px; margin-top:36px; }
-  .tab-btn{
-    font-family: var(--sans); font-size:12px; letter-spacing:.08em; text-transform:uppercase; font-weight:700;
-    cursor:pointer; background:none; color: var(--gold-1); border:1px solid var(--gold-4); border-radius:999px; padding:11px 24px;
-    outline: none; box-shadow: 0 0 0 0 rgba(245,206,167,0);
-    transition: background .3s var(--ease), color .3s var(--ease), border-color .3s var(--ease), box-shadow .3s var(--ease), transform .3s var(--ease);
-  }
-  .tab-btn:hover{ border-color: var(--gold-1); }
-  .tab-btn:active{ transform: scale(.97); }
-  .tab-btn:focus-visible{ box-shadow: 0 0 0 3px rgba(245,206,167,.4); border-color: var(--gold-1); }
-  .tab-btn.active{ background: linear-gradient(135deg, var(--gold-1), var(--gold-3)); color:#20140A; border-color: transparent; }
-
-  .tab-panels{
-    border-top:1px solid var(--line); margin-top:40px; padding-top: clamp(40px,7vw,64px);
-    position:relative; z-index:1; overflow:hidden; transition: height .5s var(--ease);
-  }
-  .tab-panel{ display:none; opacity:1; transform: translateX(0); transition: opacity .35s var(--ease), transform .35s var(--ease); }
-  .tab-panel.active{ display:block; }
-  .tab-panel.exiting{ opacity:0; transform: translateX(-32px); }
-  .tab-panel.entering{ animation: panelIn .6s var(--ease); }
-  @keyframes panelIn{ from{ opacity:0; transform: translateX(48px);} to{ opacity:1; transform: translateX(0);} }
-  @media (prefers-reduced-motion: reduce){
-    .tab-panels{ transition:none; }
-    .tab-panel{ transition:none; }
-    .tab-panel.entering{ animation:none; }
-  }
-
-  .area-head{ display:flex; align-items:baseline; gap:20px; }
-  .area-head .num{ font-family: var(--display); font-weight:600; font-size: clamp(30px,3.6vw,44px); color: var(--gold-4); }
-  .area-head h2{ font-size: clamp(28px,3.6vw,44px); }
-  .area-intro{ margin-top:16px; max-width:70ch; color:#C9D2CA; font-size:15.5px; }
-
-  .topic-grid{ display:grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--line); margin-top:40px; border:1px solid var(--line); }
-  .topic{ background: var(--ink); padding: 26px 28px; }
-  .topic h3{ font-family: var(--sans); font-weight:700; font-size:14.5px; letter-spacing:.02em; color: var(--gold-1); text-transform:uppercase; }
-  .topic p{ margin-top:10px; font-size:14.5px; color:#C4CEC5; line-height:1.65; }
-
-  .calc-cta{ margin-top:40px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:20px 28px; background: var(--ink-3); border:1px solid var(--gold-4); border-radius:4px; padding: clamp(20px,3vw,28px); }
-  .calc-cta h3{ font-family: var(--display); font-size: clamp(24px,2.6vw,30px); margin:0; }
-  .calc-cta p{ margin:8px 0 0; color:#C8D2CA; max-width:52ch; }
-  .faq{ margin-top:56px; }
-  .faq-label{ font-size:11.5px; letter-spacing:.2em; text-transform:uppercase; color: var(--muted); margin-bottom:6px; }
-  .faq-item{ border-bottom:1px solid var(--line); }
-  .faq-item summary{
-    cursor:pointer; padding:20px 0; font-family: var(--display); font-weight:600; font-size: clamp(16px,1.8vw,19px);
-    color: var(--cream); display:flex; justify-content:space-between; align-items:center; gap:20px; list-style:none;
-  }
-  .faq-item summary::-webkit-details-marker{ display:none; }
-  .faq-item summary::after{ content:"+"; color: var(--gold-1); font-size:22px; font-family: var(--display); flex:none; transition: transform .2s; }
-  .faq-item[open] summary::after{ transform: rotate(45deg); }
-  .faq-item .answer{ padding-bottom:22px; color:#C4CEC5; font-size:14.5px; line-height:1.75; max-width:72ch; }
-
-  .cta-band{ padding-block: clamp(56px,9vw,96px); background: var(--ink-2); border-top:1px solid var(--line); text-align:center; position:relative; z-index:1; }
-  .cta-band h2{ font-size: clamp(28px,3.6vw,42px); max-width:20ch; margin-inline:auto; }
-  .cta-band .actions{ display:flex; justify-content:center; gap:18px; margin-top:32px; flex-wrap:wrap; }
-
-  footer{ padding-block: 36px; border-top:1px solid var(--line); }
-  .footer-row{ display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap; }
-  .footer-brand{ display:flex; align-items:center; gap:12px; }
-  .footer-brand img{ height:34px; }
-  .footer-note{ font-size:11.5px; color: var(--muted); max-width:60ch; line-height:1.7; }
-  .footer-links{ display:flex; gap:22px; }
-  .footer-links a{ font-size:12.5px; text-decoration:none; color:#D9E2DA; letter-spacing:.05em; text-transform:uppercase; }
-  .footer-links a:hover{ color: var(--gold-1); }
-
-  .footer-social{ display:flex; gap:10px; }
-  .footer-social a{
-    width:38px; height:38px; border-radius:50%; border:1px solid var(--gold-4);
-    display:flex; align-items:center; justify-content:center; color: var(--gold-1);
-    transition: border-color .3s var(--ease), background .3s var(--ease), transform .3s var(--ease), color .3s var(--ease);
-  }
-  .footer-social a:hover{ border-color: var(--gold-1); background: var(--ink-3); color: var(--cream); transform: translateY(-2px); }
-  .footer-social svg{ width:17px; height:17px; }
-
-  .whatsapp-float{
-    position:fixed; right: clamp(16px,3vw,28px); bottom: clamp(16px,3vw,28px); z-index:60;
-    width:56px; height:56px; border-radius:50%; display:flex; align-items:center; justify-content:center;
-    background: linear-gradient(135deg, var(--gold-1), var(--gold-3)); box-shadow: 0 8px 24px rgba(0,0,0,.35);
-    transition: transform .2s;
-  }
-  .whatsapp-float:hover{ transform: scale(1.06); }
-  .whatsapp-float svg{ width:30px; height:30px; }
-
-  /* Topo com quatro itens (Área do Cliente, Área da Equipe, Fale Conosco e
-     Instagram): botões sem quebra de linha e logo que não encolhe. Abaixo de
-     1180px eles não cabem ao lado do menu, então o topo passa ao menu
-     recolhível (antes isso só acontecia abaixo de 900px). */
-  .brand{ flex:none; }
-  .header-cta .btn{ white-space:nowrap; padding:12px 18px; font-size:12.5px; }
-  @media (max-width: 1180px){
-    nav{ display:none; }
-    .header-cta{ display:none; }
-    .menu-toggle{ display:flex; }
-    .mobile-menu{
-      display:flex; flex-direction:column; gap:2px; max-height:0; overflow:hidden;
-      background: var(--ink-2); border-top:1px solid transparent; transition: max-height .3s ease;
-    }
-    .mobile-menu.open{ max-height:560px; border-top-color: var(--line); }
-    .mobile-menu a{
-      padding: 16px clamp(20px,6vw,64px); font-size:14px; letter-spacing:.06em; text-transform:uppercase;
-      text-decoration:none; color:#D9E2DA; border-bottom:1px solid var(--line);
-    }
-    .mobile-menu a.btn{ margin: 14px clamp(20px,6vw,64px); text-align:center; justify-content:center; border-bottom:none; }
-  }
-
-  @media (max-width: 900px){
-    header .wrap{ padding-inline: 16px; }
-    .brand img{ height:36px; }
-    .topic-grid{ grid-template-columns:1fr; }
-    .footer-row{ flex-direction:column; align-items:flex-start; }
-  }
-</style>
+<link rel="stylesheet" href="/assets/site.css?v=5dc8c60b68">
 </head>
 <body>
-
-<div class="glow" style="width:560px;height:560px;top:-220px;right:-160px;"></div>
-<div class="glow" style="width:420px;height:420px;top:920px;left:-180px;opacity:.16;"></div>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<div class="fundo" aria-hidden="true"><div class="glow um"></div><div class="glow dois"></div></div>
 
 <header id="site-header">
   <div class="wrap row">
-    <a class="brand" href="index.html">
-      <img src="assets/lockup-gold.webp" width="315" height="150" alt="Lobato &amp; Salazar Advocacia">
+    <a class="brand" href="/" aria-label="Lobato &amp; Salazar Advocacia: página inicial">
+      <img src="/assets/lockup-gold.webp" width="315" height="150" alt="Lobato &amp; Salazar Advocacia">
     </a>
-    <nav>
-      <a href="atuacao.html" class="active">Atuação</a>
+    <nav class="menu" aria-label="Menu do site">
+      <a href="/atuacao.html" aria-current="page">Atuação</a>
       <a href="/artigos/">Artigos</a>
-      <a href="equipe.html">Equipe</a>
-      <a href="index.html#escritorio">Escritório</a>
-      <a href="index.html#contato">Contato</a>
+      <a href="/artigos/calculadora-de-rescisao/">Calculadora</a>
+      <a href="/equipe.html">Equipe</a>
+      <a href="/#escritorio">Escritório</a>
+      <a href="/#contato">Contato</a>
     </nav>
     <div class="header-cta">
-      <a class="header-social" href="https://www.instagram.com/lobatoesalazar.adv/" target="_blank" rel="noopener" aria-label="Instagram">
-        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/>
-          <circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/>
-          <circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/>
-        </svg>
-      </a>
+      <a class="header-social" href="https://www.instagram.com/lobatoesalazar.adv/" target="_blank" rel="noopener" aria-label="Perfil do escritório no Instagram (abre em outra aba)"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg></a>
       <a class="btn btn-line" href="https://sistema.lobatoesalazar.cloud/portal/login/" target="_blank" rel="noopener">Área do Cliente</a>
-      <a class="btn btn-line" href="https://sistema.lobatoesalazar.cloud/login/" target="_blank" rel="noopener">Área da Equipe</a>
-      <a class="btn btn-gold" href="index.html#contato">Fale Conosco</a>
+      <a class="btn btn-line so-largo" href="https://sistema.lobatoesalazar.cloud/login/" target="_blank" rel="noopener">Área da Equipe</a>
+      <a class="btn btn-gold" href="/#contato">Fale Conosco</a>
     </div>
-    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
-      <span></span><span></span><span></span>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+      <span class="tracos" aria-hidden="true"><span></span><span></span><span></span></span>Menu
     </button>
   </div>
-  <nav class="mobile-menu" id="mobile-menu">
-    <a href="atuacao.html">Atuação</a>
-    <a href="/artigos/">Artigos</a>
-    <a href="equipe.html">Equipe</a>
-    <a href="index.html#escritorio">Escritório</a>
-    <a href="index.html#contato">Contato</a>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Menu do site">
+      <a href="/atuacao.html" aria-current="page">Atuação</a>
+      <a href="/artigos/">Artigos</a>
+      <a href="/artigos/calculadora-de-rescisao/">Calculadora</a>
+      <a href="/equipe.html">Equipe</a>
+      <a href="/#escritorio">Escritório</a>
+      <a href="/#contato">Contato</a>
     <a href="https://sistema.lobatoesalazar.cloud/portal/login/" target="_blank" rel="noopener">Área do Cliente</a>
     <a href="https://sistema.lobatoesalazar.cloud/login/" target="_blank" rel="noopener">Área da Equipe</a>
-    <a class="mobile-social" href="https://www.instagram.com/lobatoesalazar.adv/" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/>
-        <circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/>
-        <circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/>
-      </svg>
-      Instagram
-    </a>
-    <a class="btn btn-gold" href="index.html#contato">Fale Conosco</a>
+    <a href="https://www.instagram.com/lobatoesalazar.adv/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg>Instagram</a>
+    <a class="btn btn-gold" href="/#contato">Fale Conosco</a>
   </nav>
 </header>
 
-<section class="page-hero">
+<main id="conteudo" tabindex="-1">
+<section class="page-hero" id="areas">
   <div class="wrap">
     <div class="eyebrow">Áreas de Atuação</div>
-    <h1 style="margin-top:18px;">Cinco frentes. Uma só equipe.</h1>
-    <p>Cada área abaixo é conduzida com o mesmo rigor técnico, sob os mesmos advogados. Veja o que cobrimos em cada uma.</p>
-    <div class="tabs" role="tablist">
-      <button class="tab-btn" data-tab="trabalhista" role="tab">Trabalhista</button>
-      <button class="tab-btn" data-tab="previdenciario" role="tab">Previdenciário</button>
-      <button class="tab-btn" data-tab="civel" role="tab">Cível</button>
-      <button class="tab-btn" data-tab="familia" role="tab">Família</button>
-      <button class="tab-btn" data-tab="criminal" role="tab">Criminal</button>
+    <h1>Cinco frentes. Uma só equipe.</h1>
+    <p class="lead">Cada área abaixo é conduzida com o mesmo rigor técnico, sob os mesmos advogados. Veja o que cobrimos em cada uma.</p>
+    <div class="tabs" role="tablist" aria-label="Áreas de atuação">
+      <button class="tab-btn" type="button" role="tab" id="aba-trabalhista" data-tab="trabalhista" aria-controls="trabalhista" aria-selected="false">Trabalhista</button>
+      <button class="tab-btn" type="button" role="tab" id="aba-previdenciario" data-tab="previdenciario" aria-controls="previdenciario" aria-selected="false">Previdenciário</button>
+      <button class="tab-btn" type="button" role="tab" id="aba-civel" data-tab="civel" aria-controls="civel" aria-selected="false">Cível</button>
+      <button class="tab-btn" type="button" role="tab" id="aba-familia" data-tab="familia" aria-controls="familia" aria-selected="false">Família</button>
+      <button class="tab-btn" type="button" role="tab" id="aba-criminal" data-tab="criminal" aria-controls="criminal" aria-selected="false">Criminal</button>
     </div>
   </div>
 </section>
 
-<section>
+<section style="padding-top:0;">
   <div class="wrap">
     <div class="tab-panels" id="tab-panels">
-
-    <div class="tab-panel" data-panel="trabalhista">
-    <div class="area-head"><span class="num">01</span><h2>Trabalhista</h2></div>
-    <p class="area-intro">Atuação para empregados e empregadores, da fase de conhecimento à execução, sempre com cálculo técnico e estratégia processual desde o primeiro atendimento.</p>
-    <div class="topic-grid">
-      <div class="topic"><h3>Rescisão e verbas rescisórias</h3><p>Cálculo e cobrança de verbas não pagas, aviso prévio, FGTS e seguro-desemprego.</p></div>
-      <div class="topic"><h3>Horas extras e jornada</h3><p>Horas extras, intervalo intrajornada, banco de horas e adicional noturno.</p></div>
-      <div class="topic"><h3>Assédio moral e dano moral</h3><p>Situações de humilhação, constrangimento e pressão indevida no ambiente de trabalho.</p></div>
-      <div class="topic"><h3>Doenças e acidentes de trabalho</h3><p>Estabilidade acidentária e indenizações por acidente ou doença ocupacional.</p></div>
-      <div class="topic"><h3>Rescisão indireta</h3><p>Quando o empregador descumpre obrigações e o empregado tem justa causa para sair.</p></div>
-      <div class="topic"><h3>Defesa de empregadores</h3><p>Consultoria preventiva e defesa técnica em reclamações trabalhistas.</p></div>
-    </div>
-    <div class="calc-cta">
-      <div>
-        <h3>Calculadora de rescisão</h3>
-        <p>Saiu do emprego? Veja em um minuto uma estimativa do que a empresa deve pagar: saldo de salário, aviso prévio, 13º, férias e FGTS. Gratuito, sem cadastro.</p>
+    <div class="tab-panel" role="tabpanel" id="trabalhista" data-panel="trabalhista" aria-labelledby="aba-trabalhista">
+      <div class="area-head"><span class="num" aria-hidden="true">01</span><h2>Trabalhista</h2></div>
+      <p class="area-intro">Atuação para empregados e empregadores, da fase de conhecimento à execução, sempre com cálculo técnico e estratégia processual desde o primeiro atendimento.</p>
+      <div class="area-acoes">
+        <a class="btn btn-gold" href="https://wa.me/5598985246601?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Lobato%20%26%20Salazar%20Advocacia%20e%20tenho%20interesse%20em%20atendimento%20em%20Direito%20Trabalhista." data-area="trabalhista" target="_blank" rel="noopener">Falar sobre um caso de Direito Trabalhista</a>
+        <a class="link-ouro" href="/direito-trabalhista.html">Ver a página de Direito Trabalhista</a>
+        <a class="link-ouro" href="/artigos/?area=trabalhista">Ler artigos de Direito Trabalhista</a>
       </div>
-      <a class="btn btn-gold" href="/artigos/calculadora-de-rescisao/">Calcular a rescisão</a>
-    </div>
-    <div class="faq">
-      <div class="faq-label">Perguntas frequentes</div>
-      <details class="faq-item">
-        <summary>Fui demitido sem justa causa. Quais são meus direitos?</summary>
-        <div class="answer">Quando você é demitido sem ter feito nada de errado, a empresa precisa acertar tudo: os dias que faltam do seu salário, as férias que você ainda não tirou (com aquele extra de 1/3), o 13º proporcional ao tempo trabalhado no ano e o aviso prévio. Além disso, você pode sacar o FGTS e ainda recebe uma multa de 40% em cima dele. Cumprindo os requisitos, também tem direito ao seguro-desemprego.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Como é calculado o Termo de Rescisão do Contrato de Trabalho?</summary>
-        <div class="answer">É basicamente o documento que soma tudo o que você tem direito a receber ao sair do emprego: salário dos dias trabalhados, férias, 13º, aviso prévio e a multa do FGTS. A empresa tem até 10 dias, contados a partir do seu desligamento, para calcular tudo, pagar e entregar os papéis.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Qual o prazo para entrar com uma ação trabalhista depois de sair do emprego?</summary>
-        <div class="answer">Você tem até 2 anos, contados a partir da data em que saiu do emprego, para entrar na Justiça cobrando algum direito que não foi pago. Mas atenção: dentro desse prazo, só dá para cobrar coisas dos últimos 5 anos trabalhados, não do início do contrato lá atrás.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Demissão por acordo (mútuo consentimento): vale a pena aceitar?</summary>
-        <div class="answer">É quando você e a empresa concordam em encerrar o contrato juntos. Nesse caso, você recebe metade do aviso prévio, uma multa menor sobre o FGTS (20% em vez de 40%) e pode sacar até 80% do fundo, mas perde o direito ao seguro-desemprego. Vale a pena? Depende da sua situação, o ideal é conversar com um advogado antes de assinar qualquer coisa.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Como provar horas extras não pagas?</summary>
-        <div class="answer">O jeito mais simples é guardar o cartão de ponto, prints de mensagens combinando horário, escalas de trabalho, ou contar com colegas que possam confirmar como testemunhas. Qualquer hora extra trabalhada precisa ser paga com pelo menos 50% a mais do valor da sua hora normal.</div>
-      </details>
-    </div>
-    </div>
-
-    <div class="tab-panel" data-panel="previdenciario">
-    <div class="area-head"><span class="num">02</span><h2>Previdenciário</h2></div>
-    <p class="area-intro">Do requerimento administrativo ao recurso judicial contra o INSS, acompanhando cálculos e prazos com atenção técnica.</p>
-    <div class="topic-grid">
-      <div class="topic"><h3>Aposentadorias</h3><p>Por idade, tempo de contribuição, especial e por invalidez.</p></div>
-      <div class="topic"><h3>Benefícios por incapacidade</h3><p>Auxílio-doença, BPC/LOAS e perícias médicas.</p></div>
-      <div class="topic"><h3>Pensão por morte</h3><p>Habilitação de dependentes e revisão de valores.</p></div>
-      <div class="topic"><h3>Revisão de benefícios</h3><p>Recálculo de benefícios já concedidos com valor abaixo do devido.</p></div>
-      <div class="topic"><h3>Recursos administrativos e judiciais</h3><p>Contestação de indeferimentos e cessações indevidas junto ao INSS.</p></div>
-      <div class="topic"><h3>Planejamento previdenciário</h3><p>Simulação da melhor estratégia de aposentadoria antes do requerimento.</p></div>
-    </div>
-    <div class="faq">
-      <div class="faq-label">Perguntas frequentes</div>
-      <details class="faq-item">
-        <summary>A aposentadoria por tempo de contribuição acabou?</summary>
-        <div class="answer">Sim e não. Essa aposentadoria não existe mais como regra para quem está começando a contribuir agora. Mas se você já vinha contribuindo antes da reforma de 2019, ainda pode ter direito a ela pelas regras de transição, vale a pena simular o seu caso.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Quais são os requisitos da aposentadoria por idade hoje?</summary>
-        <div class="answer">Hoje em dia, homens precisam ter 65 anos e mulheres 62 anos, além de um tempo mínimo de contribuição (20 anos para homens e 15 para mulheres). Mas existem regras de transição que podem reduzir essa idade, dependendo de quando você começou a trabalhar.</div>
-      </details>
-      <details class="faq-item">
-        <summary>O que é a regra de pontos?</summary>
-        <div class="answer">É uma forma de calcular se você já pode se aposentar somando sua idade com o tempo que contribuiu. Em 2026, esse total precisa chegar a 103 pontos para homens e 93 para mulheres, e esse número vai subindo aos poucos a cada ano.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Meu benefício foi negado pelo INSS. Isso significa que não tenho direito?</summary>
-        <div class="answer">Não necessariamente! Muitas vezes o INSS nega o pedido porque falta algum documento no sistema, não porque a pessoa não tem direito de verdade. Vale a pena revisar o processo com calma e, se for o caso, recorrer, seja pedindo revisão direto no INSS ou entrando na Justiça.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Quando tenho direito ao auxílio-doença?</summary>
-        <div class="answer">Quando você fica impossibilitado de trabalhar por mais de 15 dias seguidos por causa de um problema de saúde. Pra conseguir o benefício, precisa passar por uma perícia médica do INSS. Se for negado e você achar que tem direito, pode recorrer.</div>
-      </details>
-    </div>
+      <div class="topic-grid">
+        <div class="topic"><h3>Rescisão e verbas rescisórias</h3><p>Cálculo e cobrança de verbas não pagas, aviso prévio, FGTS e seguro-desemprego.</p></div>
+        <div class="topic"><h3>Horas extras e jornada</h3><p>Horas extras, intervalo intrajornada, banco de horas e adicional noturno.</p></div>
+        <div class="topic"><h3>Assédio moral e dano moral</h3><p>Situações de humilhação, constrangimento e pressão indevida no ambiente de trabalho.</p></div>
+        <div class="topic"><h3>Doenças e acidentes de trabalho</h3><p>Estabilidade acidentária e indenizações por acidente ou doença ocupacional.</p></div>
+        <div class="topic"><h3>Rescisão indireta</h3><p>Quando o empregador descumpre obrigações e o empregado tem justa causa para sair.</p></div>
+        <div class="topic"><h3>Defesa de empregadores</h3><p>Consultoria preventiva e defesa técnica em reclamações trabalhistas.</p></div>
+      </div>
+      <div class="calc-cta">
+        <div>
+          <h3>Calculadora de rescisão</h3>
+          <p>Saiu do emprego? Veja em um minuto uma estimativa do que a empresa deve pagar: saldo de salário, aviso prévio, 13º, férias e FGTS. Gratuito, sem cadastro.</p>
+        </div>
+        <a class="btn btn-gold" href="/artigos/calculadora-de-rescisao/">Calcular a rescisão</a>
+      </div>
+      <div class="faq">
+        <h3 class="faq-label">Perguntas frequentes de Direito Trabalhista</h3>
+        <details class="faq-item">
+          <summary>Fui demitido sem justa causa. Quais são meus direitos?</summary>
+          <div class="answer">Quando você é demitido sem ter feito nada de errado, a empresa precisa acertar tudo: os dias que faltam do seu salário, as férias que você ainda não tirou (com aquele extra de 1/3), o 13º proporcional ao tempo trabalhado no ano e o aviso prévio. Além disso, você pode sacar o FGTS e ainda recebe uma multa de 40% em cima dele. Cumprindo os requisitos, também tem direito ao seguro-desemprego.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Como é calculado o Termo de Rescisão do Contrato de Trabalho?</summary>
+          <div class="answer">É basicamente o documento que soma tudo o que você tem direito a receber ao sair do emprego: salário dos dias trabalhados, férias, 13º, aviso prévio e a multa do FGTS. A empresa tem até 10 dias, contados a partir do seu desligamento, para calcular tudo, pagar e entregar os papéis.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Qual o prazo para entrar com uma ação trabalhista depois de sair do emprego?</summary>
+          <div class="answer">Você tem até 2 anos, contados a partir da data em que saiu do emprego, para entrar na Justiça cobrando algum direito que não foi pago. Mas atenção: dentro desse prazo, só dá para cobrar coisas dos últimos 5 anos trabalhados, não do início do contrato lá atrás.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Demissão por acordo (mútuo consentimento): vale a pena aceitar?</summary>
+          <div class="answer">É quando você e a empresa concordam em encerrar o contrato juntos. Nesse caso, você recebe metade do aviso prévio, uma multa menor sobre o FGTS (20% em vez de 40%) e pode sacar até 80% do fundo, mas perde o direito ao seguro-desemprego. Vale a pena? Depende da sua situação, o ideal é conversar com um advogado antes de assinar qualquer coisa.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Como provar horas extras não pagas?</summary>
+          <div class="answer">O jeito mais simples é guardar o cartão de ponto, prints de mensagens combinando horário, escalas de trabalho, ou contar com colegas que possam confirmar como testemunhas. Qualquer hora extra trabalhada precisa ser paga com pelo menos 50% a mais do valor da sua hora normal.</div>
+        </details>
+      </div>
     </div>
 
-    <div class="tab-panel" data-panel="civel">
-    <div class="area-head"><span class="num">03</span><h2>Cível</h2></div>
-    <p class="area-intro">Atuação consultiva e contenciosa em contratos, cobranças, responsabilidade civil e relações de consumo.</p>
-    <div class="topic-grid">
-      <div class="topic"><h3>Contratos</h3><p>Elaboração, revisão e litígios contratuais.</p></div>
-      <div class="topic"><h3>Responsabilidade civil</h3><p>Indenizações por danos materiais, morais e estéticos.</p></div>
-      <div class="topic"><h3>Cobranças e execuções</h3><p>Cobrança de dívidas e execução de títulos extrajudiciais.</p></div>
-      <div class="topic"><h3>Negativação indevida</h3><p>Retirada de nome negativado por engano e pedido de indenização.</p></div>
-      <div class="topic"><h3>Direito do consumidor</h3><p>Cobrança indevida, vícios em produtos e serviços, práticas abusivas.</p></div>
-    </div>
-    <div class="faq">
-      <div class="faq-label">Perguntas frequentes</div>
-      <details class="faq-item">
-        <summary>Fui cobrado por uma dívida que não reconheço. O que fazer?</summary>
-        <div class="answer">Você tem o direito de exigir que a empresa prove que a dívida é sua, mostrando o contrato, gravações ou registros da contratação. Nas relações de consumo, inclusive, é a empresa que precisa provar que a cobrança é legítima, não você que precisa provar que não deve.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Meu nome foi negativado por engano. Tenho direito a indenização?</summary>
-        <div class="answer">Na maioria dos casos, sim. Quando não existe nenhuma outra negativação legítima no seu nome, a Justiça entende que esse tipo de erro já causa um prejuízo automático à sua reputação e ao seu crédito, dando direito a indenização por danos morais, mesmo sem precisar provar o prejuízo caso a caso.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Paguei uma cobrança indevida. Posso receber o dobro de volta?</summary>
-        <div class="answer">Sim, essa é a regra em relações de consumo: se você pagou algo que não devia, tem direito a receber de volta o dobro do valor, a não ser que a empresa prove que errou por um motivo justificável.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Qual o prazo para entrar com ação de indenização por danos morais ou materiais?</summary>
-        <div class="answer">Em geral, você tem 3 anos pra entrar com essa ação. Mas se o problema veio de uma relação de consumo, tipo um serviço mal prestado, esse prazo pode chegar a 5 anos.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Posso cancelar um contrato que assinei e me arrependi?</summary>
-        <div class="answer">Depende de como e onde você comprou. Se foi pela internet, telefone ou fora de uma loja física, você tem até 7 dias pra desistir sem precisar justificar, e a empresa tem que devolver seu dinheiro. Já contratos assinados presencialmente costumam exigir alguma cláusula de rescisão ou acordo entre as partes.</div>
-      </details>
-    </div>
-    </div>
-
-    <div class="tab-panel" data-panel="familia">
-    <div class="area-head"><span class="num">04</span><h2>Família</h2></div>
-    <p class="area-intro">Atuação dedicada às relações de família e sucessões, com o cuidado que esses casos exigem.</p>
-    <div class="topic-grid">
-      <div class="topic"><h3>Divórcio e separação</h3><p>Divórcio consensual e litigioso, separação de corpos.</p></div>
-      <div class="topic"><h3>Guarda e pensão alimentícia</h3><p>Guarda compartilhada ou unilateral, fixação e revisão de pensão.</p></div>
-      <div class="topic"><h3>Partilha de bens</h3><p>Divisão de patrimônio em divórcios e dissoluções de união estável.</p></div>
-      <div class="topic"><h3>União estável</h3><p>Reconhecimento, contrato de convivência e dissolução.</p></div>
-      <div class="topic"><h3>Inventário e sucessões</h3><p>Inventário judicial e extrajudicial, testamento e partilha entre herdeiros.</p></div>
-    </div>
-    <div class="faq">
-      <div class="faq-label">Perguntas frequentes</div>
-      <details class="faq-item">
-        <summary>Como funciona a partilha de bens no divórcio?</summary>
-        <div class="answer">Depende de como vocês se casaram. No caso mais comum, a comunhão parcial, tudo que o casal comprou junto durante o casamento é dividido meio a meio. Já o que cada um já tinha antes de casar, ou recebeu de herança, fica de fora dessa divisão.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Um acordo de partilha feito só entre o casal, sem passar por cartório ou pela Justiça, vale?</summary>
-        <div class="answer">Não. Mesmo que os dois estejam de acordo, esse tipo de combinação informal não tem validade legal. Pra ter valor de verdade, precisa passar pela Justiça ou ser feito em cartório, por escritura pública.</div>
-      </details>
-      <details class="faq-item">
-        <summary>A guarda compartilhada acaba com a obrigação de pagar pensão alimentícia?</summary>
-        <div class="answer">Não. Mesmo dividindo a guarda, quem não mora com a criança no dia a dia continua precisando ajudar financeiramente, de forma proporcional às despesas dela.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Dívidas contraídas durante o casamento também são divididas no divórcio?</summary>
-        <div class="answer">Sim, se essas dívidas foram feitas pensando na família. Na hora de dividir tudo, o juiz olha o que sobrou de patrimônio depois de descontar as dívidas, pra chegar numa divisão justa entre os dois.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Qual o prazo para dar entrada no inventário depois de um falecimento?</summary>
-        <div class="answer">O prazo é de 60 dias a partir do falecimento. Quem perde esse prazo paga uma multa sobre o imposto de herança (ITCMD), que costuma crescer quanto maior o atraso, então vale a pena não deixar acumular.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Quem vive em união estável tem direito à herança?</summary>
-        <div class="answer">Sim. Hoje a lei garante ao companheiro sobrevivente praticamente os mesmos direitos de quem era casado oficialmente, sobre os bens adquiridos durante a união. Não ter um contrato formal de união estável não tira esse direito, mas formalizar em vida deixa o inventário bem mais rápido e mais barato depois.</div>
-      </details>
-    </div>
+    <div class="tab-panel" role="tabpanel" id="previdenciario" data-panel="previdenciario" aria-labelledby="aba-previdenciario">
+      <div class="area-head"><span class="num" aria-hidden="true">02</span><h2>Previdenciário</h2></div>
+      <p class="area-intro">Do requerimento administrativo ao recurso judicial contra o INSS, acompanhando cálculos e prazos com atenção técnica.</p>
+      <div class="area-acoes">
+        <a class="btn btn-gold" href="https://wa.me/5598985246601?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Lobato%20%26%20Salazar%20Advocacia%20e%20tenho%20interesse%20em%20atendimento%20em%20Direito%20Previdenci%C3%A1rio." data-area="previdenciario" target="_blank" rel="noopener">Falar sobre um caso de Direito Previdenciário</a>
+        <a class="link-ouro" href="/direito-previdenciario.html">Ver a página de Direito Previdenciário</a>
+        <a class="link-ouro" href="/artigos/?area=previdenciario">Ler artigos de Direito Previdenciário</a>
+      </div>
+      <div class="topic-grid">
+        <div class="topic"><h3>Aposentadorias</h3><p>Por idade, tempo de contribuição, especial e por invalidez.</p></div>
+        <div class="topic"><h3>Benefícios por incapacidade</h3><p>Auxílio-doença, BPC/LOAS e perícias médicas.</p></div>
+        <div class="topic"><h3>Pensão por morte</h3><p>Habilitação de dependentes e revisão de valores.</p></div>
+        <div class="topic"><h3>Revisão de benefícios</h3><p>Recálculo de benefícios já concedidos com valor abaixo do devido.</p></div>
+        <div class="topic"><h3>Recursos administrativos e judiciais</h3><p>Contestação de indeferimentos e cessações indevidas junto ao INSS.</p></div>
+        <div class="topic"><h3>Planejamento previdenciário</h3><p>Simulação da melhor estratégia de aposentadoria antes do requerimento.</p></div>
+      </div>
+      <div class="faq">
+        <h3 class="faq-label">Perguntas frequentes de Direito Previdenciário</h3>
+        <details class="faq-item">
+          <summary>A aposentadoria por tempo de contribuição acabou?</summary>
+          <div class="answer">Sim e não. Essa aposentadoria não existe mais como regra para quem está começando a contribuir agora. Mas se você já vinha contribuindo antes da reforma de 2019, ainda pode ter direito a ela pelas regras de transição, vale a pena simular o seu caso.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Quais são os requisitos da aposentadoria por idade hoje?</summary>
+          <div class="answer">Hoje em dia, homens precisam ter 65 anos e mulheres 62 anos, além de um tempo mínimo de contribuição (20 anos para homens e 15 para mulheres). Mas existem regras de transição que podem reduzir essa idade, dependendo de quando você começou a trabalhar.</div>
+        </details>
+        <details class="faq-item">
+          <summary>O que é a regra de pontos?</summary>
+          <div class="answer">É uma forma de calcular se você já pode se aposentar somando sua idade com o tempo que contribuiu. Em 2026, esse total precisa chegar a 103 pontos para homens e 93 para mulheres, e esse número vai subindo aos poucos a cada ano.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Meu benefício foi negado pelo INSS. Isso significa que não tenho direito?</summary>
+          <div class="answer">Não necessariamente! Muitas vezes o INSS nega o pedido porque falta algum documento no sistema, não porque a pessoa não tem direito de verdade. Vale a pena revisar o processo com calma e, se for o caso, recorrer, seja pedindo revisão direto no INSS ou entrando na Justiça.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Quando tenho direito ao auxílio-doença?</summary>
+          <div class="answer">Quando você fica impossibilitado de trabalhar por mais de 15 dias seguidos por causa de um problema de saúde. Pra conseguir o benefício, precisa passar por uma perícia médica do INSS. Se for negado e você achar que tem direito, pode recorrer.</div>
+        </details>
+      </div>
     </div>
 
-    <div class="tab-panel" data-panel="criminal">
-    <div class="area-head"><span class="num">05</span><h2>Criminal</h2></div>
-    <p class="area-intro">Defesa técnica desde o inquérito até o julgamento, com atuação em Tribunal do Júri e Lei de Drogas.</p>
-    <div class="topic-grid">
-      <div class="topic"><h3>Inquéritos e processos criminais</h3><p>Acompanhamento desde a fase policial até a sentença.</p></div>
-      <div class="topic"><h3>Tribunal do Júri</h3><p>Defesa técnica em crimes dolosos contra a vida.</p></div>
-      <div class="topic"><h3>Lei de Drogas</h3><p>Defesa em casos de tráfico, porte e associação (Lei 11.343/2006).</p></div>
-      <div class="topic"><h3>Prisões e medidas cautelares</h3><p>Habeas corpus, liberdade provisória e revisão de medidas cautelares.</p></div>
-    </div>
-    <div class="faq">
-      <div class="faq-label">Perguntas frequentes</div>
-      <details class="faq-item">
-        <summary>Fui preso em flagrante. O que acontece nas primeiras 24 horas?</summary>
-        <div class="answer">A polícia registra tudo em um documento chamado auto de prisão em flagrante. Em até 24 horas, a pessoa presa precisa ser levada a um juiz numa audiência (a audiência de custódia), onde ele vai decidir se ela continua presa, se a prisão vira algo mais grave (preventiva) ou se ela pode responder ao processo em liberdade.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Tenho direito a ficar calado?</summary>
-        <div class="answer">Sim, e esse é um direito seu garantido por lei. Ninguém é obrigado a falar algo que possa incriminar a si mesmo, e ficar calado não pode ser usado contra você nem interpretado como se fosse uma confissão.</div>
-      </details>
-      <details class="faq-item">
-        <summary>O que é audiência de custódia?</summary>
-        <div class="answer">É quando a pessoa presa é levada pessoalmente até um juiz, em até 24 horas depois da prisão, pra ele avaliar se está tudo certo com a prisão e decidir o que acontece a partir dali: seguir presa, usar alguma medida alternativa (como tornozeleira) ou responder em liberdade.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Posso ser condenado só com base em depoimento, sem provas materiais?</summary>
-        <div class="answer">Depende do caso e de como o juiz avalia tudo que foi apresentado no processo. Por isso é tão importante ter um advogado acompanhando desde o primeiro momento, pra garantir que a defesa seja bem construída desde o início.</div>
-      </details>
-      <details class="faq-item">
-        <summary>Prisão preventiva é definitiva?</summary>
-        <div class="answer">Não, de jeito nenhum. Ela é uma medida temporária, que pode ser revista a qualquer momento durante o processo, e pode até ser trocada por outras alternativas, como usar tornozeleira eletrônica ou responder em liberdade.</div>
-      </details>
-    </div>
+    <div class="tab-panel" role="tabpanel" id="civel" data-panel="civel" aria-labelledby="aba-civel">
+      <div class="area-head"><span class="num" aria-hidden="true">03</span><h2>Cível</h2></div>
+      <p class="area-intro">Atuação consultiva e contenciosa em contratos, cobranças, responsabilidade civil e relações de consumo.</p>
+      <div class="area-acoes">
+        <a class="btn btn-gold" href="https://wa.me/5598985246601?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Lobato%20%26%20Salazar%20Advocacia%20e%20tenho%20interesse%20em%20atendimento%20em%20Direito%20C%C3%ADvel." data-area="civel" target="_blank" rel="noopener">Falar sobre um caso de Direito Cível</a>
+        <a class="link-ouro" href="/artigos/?area=civel">Ler artigos de Direito Cível</a>
+      </div>
+      <div class="topic-grid">
+        <div class="topic"><h3>Contratos</h3><p>Elaboração, revisão e litígios contratuais.</p></div>
+        <div class="topic"><h3>Responsabilidade civil</h3><p>Indenizações por danos materiais, morais e estéticos.</p></div>
+        <div class="topic"><h3>Cobranças e execuções</h3><p>Cobrança de dívidas e execução de títulos extrajudiciais.</p></div>
+        <div class="topic"><h3>Negativação indevida</h3><p>Retirada de nome negativado por engano e pedido de indenização.</p></div>
+        <div class="topic"><h3>Direito do consumidor</h3><p>Cobrança indevida, vícios em produtos e serviços, práticas abusivas.</p></div>
+      </div>
+      <div class="faq">
+        <h3 class="faq-label">Perguntas frequentes de Direito Cível</h3>
+        <details class="faq-item">
+          <summary>Fui cobrado por uma dívida que não reconheço. O que fazer?</summary>
+          <div class="answer">Você tem o direito de exigir que a empresa prove que a dívida é sua, mostrando o contrato, gravações ou registros da contratação. Nas relações de consumo, inclusive, é a empresa que precisa provar que a cobrança é legítima, não você que precisa provar que não deve.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Meu nome foi negativado por engano. Tenho direito a indenização?</summary>
+          <div class="answer">Na maioria dos casos, sim. Quando não existe nenhuma outra negativação legítima no seu nome, a Justiça entende que esse tipo de erro já causa um prejuízo automático à sua reputação e ao seu crédito, dando direito a indenização por danos morais, mesmo sem precisar provar o prejuízo caso a caso.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Paguei uma cobrança indevida. Posso receber o dobro de volta?</summary>
+          <div class="answer">Sim, essa é a regra em relações de consumo: se você pagou algo que não devia, tem direito a receber de volta o dobro do valor, a não ser que a empresa prove que errou por um motivo justificável.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Qual o prazo para entrar com ação de indenização por danos morais ou materiais?</summary>
+          <div class="answer">Em geral, você tem 3 anos pra entrar com essa ação. Mas se o problema veio de uma relação de consumo, tipo um serviço mal prestado, esse prazo pode chegar a 5 anos.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Posso cancelar um contrato que assinei e me arrependi?</summary>
+          <div class="answer">Depende de como e onde você comprou. Se foi pela internet, telefone ou fora de uma loja física, você tem até 7 dias pra desistir sem precisar justificar, e a empresa tem que devolver seu dinheiro. Já contratos assinados presencialmente costumam exigir alguma cláusula de rescisão ou acordo entre as partes.</div>
+        </details>
+      </div>
     </div>
 
+    <div class="tab-panel" role="tabpanel" id="familia" data-panel="familia" aria-labelledby="aba-familia">
+      <div class="area-head"><span class="num" aria-hidden="true">04</span><h2>Família</h2></div>
+      <p class="area-intro">Atuação dedicada às relações de família e sucessões, com o cuidado que esses casos exigem.</p>
+      <div class="area-acoes">
+        <a class="btn btn-gold" href="https://wa.me/5598985246601?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Lobato%20%26%20Salazar%20Advocacia%20e%20tenho%20interesse%20em%20atendimento%20em%20Direito%20de%20Fam%C3%ADlia." data-area="familia" target="_blank" rel="noopener">Falar sobre um caso de Direito de Família</a>
+        <a class="link-ouro" href="/artigos/?area=familia">Ler artigos de Direito de Família</a>
+      </div>
+      <div class="topic-grid">
+        <div class="topic"><h3>Divórcio e separação</h3><p>Divórcio consensual e litigioso, separação de corpos.</p></div>
+        <div class="topic"><h3>Guarda e pensão alimentícia</h3><p>Guarda compartilhada ou unilateral, fixação e revisão de pensão.</p></div>
+        <div class="topic"><h3>Partilha de bens</h3><p>Divisão de patrimônio em divórcios e dissoluções de união estável.</p></div>
+        <div class="topic"><h3>União estável</h3><p>Reconhecimento, contrato de convivência e dissolução.</p></div>
+        <div class="topic"><h3>Inventário e sucessões</h3><p>Inventário judicial e extrajudicial, testamento e partilha entre herdeiros.</p></div>
+      </div>
+      <div class="faq">
+        <h3 class="faq-label">Perguntas frequentes de Direito de Família</h3>
+        <details class="faq-item">
+          <summary>Como funciona a partilha de bens no divórcio?</summary>
+          <div class="answer">Depende de como vocês se casaram. No caso mais comum, a comunhão parcial, tudo que o casal comprou junto durante o casamento é dividido meio a meio. Já o que cada um já tinha antes de casar, ou recebeu de herança, fica de fora dessa divisão.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Um acordo de partilha feito só entre o casal, sem passar por cartório ou pela Justiça, vale?</summary>
+          <div class="answer">Não. Mesmo que os dois estejam de acordo, esse tipo de combinação informal não tem validade legal. Pra ter valor de verdade, precisa passar pela Justiça ou ser feito em cartório, por escritura pública.</div>
+        </details>
+        <details class="faq-item">
+          <summary>A guarda compartilhada acaba com a obrigação de pagar pensão alimentícia?</summary>
+          <div class="answer">Não. Mesmo dividindo a guarda, quem não mora com a criança no dia a dia continua precisando ajudar financeiramente, de forma proporcional às despesas dela.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Dívidas contraídas durante o casamento também são divididas no divórcio?</summary>
+          <div class="answer">Sim, se essas dívidas foram feitas pensando na família. Na hora de dividir tudo, o juiz olha o que sobrou de patrimônio depois de descontar as dívidas, pra chegar numa divisão justa entre os dois.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Qual o prazo para dar entrada no inventário depois de um falecimento?</summary>
+          <div class="answer">O prazo é de 60 dias a partir do falecimento. Quem perde esse prazo paga uma multa sobre o imposto de herança (ITCMD), que costuma crescer quanto maior o atraso, então vale a pena não deixar acumular.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Quem vive em união estável tem direito à herança?</summary>
+          <div class="answer">Sim. Hoje a lei garante ao companheiro sobrevivente praticamente os mesmos direitos de quem era casado oficialmente, sobre os bens adquiridos durante a união. Não ter um contrato formal de união estável não tira esse direito, mas formalizar em vida deixa o inventário bem mais rápido e mais barato depois.</div>
+        </details>
+      </div>
+    </div>
+
+    <div class="tab-panel" role="tabpanel" id="criminal" data-panel="criminal" aria-labelledby="aba-criminal">
+      <div class="area-head"><span class="num" aria-hidden="true">05</span><h2>Criminal</h2></div>
+      <p class="area-intro">Defesa técnica desde o inquérito até o julgamento, com atuação em Tribunal do Júri e Lei de Drogas.</p>
+      <div class="area-acoes">
+        <a class="btn btn-gold" href="https://wa.me/5598985246601?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Lobato%20%26%20Salazar%20Advocacia%20e%20tenho%20interesse%20em%20atendimento%20em%20Direito%20Criminal." data-area="criminal" target="_blank" rel="noopener">Falar sobre um caso de Direito Criminal</a>
+        <a class="link-ouro" href="/direito-criminal.html">Ver a página de Direito Criminal</a>
+        <a class="link-ouro" href="/artigos/?area=criminal">Ler artigos de Direito Criminal</a>
+      </div>
+      <div class="topic-grid">
+        <div class="topic"><h3>Inquéritos e processos criminais</h3><p>Acompanhamento desde a fase policial até a sentença.</p></div>
+        <div class="topic"><h3>Tribunal do Júri</h3><p>Defesa técnica em crimes dolosos contra a vida.</p></div>
+        <div class="topic"><h3>Lei de Drogas</h3><p>Defesa em casos de tráfico, porte e associação (Lei 11.343/2006).</p></div>
+        <div class="topic"><h3>Prisões e medidas cautelares</h3><p>Habeas corpus, liberdade provisória e revisão de medidas cautelares.</p></div>
+      </div>
+      <div class="faq">
+        <h3 class="faq-label">Perguntas frequentes de Direito Criminal</h3>
+        <details class="faq-item">
+          <summary>Fui preso em flagrante. O que acontece nas primeiras 24 horas?</summary>
+          <div class="answer">A polícia registra tudo em um documento chamado auto de prisão em flagrante. Em até 24 horas, a pessoa presa precisa ser levada a um juiz numa audiência (a audiência de custódia), onde ele vai decidir se ela continua presa, se a prisão vira algo mais grave (preventiva) ou se ela pode responder ao processo em liberdade.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Tenho direito a ficar calado?</summary>
+          <div class="answer">Sim, e esse é um direito seu garantido por lei. Ninguém é obrigado a falar algo que possa incriminar a si mesmo, e ficar calado não pode ser usado contra você nem interpretado como se fosse uma confissão.</div>
+        </details>
+        <details class="faq-item">
+          <summary>O que é audiência de custódia?</summary>
+          <div class="answer">É quando a pessoa presa é levada pessoalmente até um juiz, em até 24 horas depois da prisão, pra ele avaliar se está tudo certo com a prisão e decidir o que acontece a partir dali: seguir presa, usar alguma medida alternativa (como tornozeleira) ou responder em liberdade.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Posso ser condenado só com base em depoimento, sem provas materiais?</summary>
+          <div class="answer">Depende do caso e de como o juiz avalia tudo que foi apresentado no processo. Por isso é tão importante ter um advogado acompanhando desde o primeiro momento, pra garantir que a defesa seja bem construída desde o início.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Prisão preventiva é definitiva?</summary>
+          <div class="answer">Não, de jeito nenhum. Ela é uma medida temporária, que pode ser revista a qualquer momento durante o processo, e pode até ser trocada por outras alternativas, como usar tornozeleira eletrônica ou responder em liberdade.</div>
+        </details>
+      </div>
+    </div>
     </div>
   </div>
 </section>
@@ -489,174 +308,48 @@
 <section class="cta-band">
   <div class="wrap">
     <h2>Sua causa pode cruzar mais de uma dessas frentes.</h2>
-    <p style="margin-top:14px; color:#D3DCD4;">Fale com o escritório e conduzimos tudo sob a mesma equipe.</p>
+    <p>Fale com o escritório e conduzimos tudo sob a mesma equipe.</p>
     <div class="actions">
-      <a class="btn btn-gold" href="https://wa.me/5598985246601?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Lobato%20%26%20Salazar%20Advocacia%20e%20gostaria%20de%20um%20atendimento." target="_blank" rel="noopener">Conversar no WhatsApp</a>
-      <a class="btn btn-line" href="index.html#contato">Ver outros contatos</a>
+      <a class="btn btn-gold" href="https://wa.me/5598985246601?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Lobato%20%26%20Salazar%20Advocacia%20e%20tenho%20interesse%20em%20um%20atendimento." target="_blank" rel="noopener">Conversar no WhatsApp</a>
+      <a class="btn btn-line" href="/#contato">Ver outros contatos</a>
     </div>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="wrap footer-row">
-    <div class="footer-brand">
-      <img src="assets/crest-gold-sm.webp" width="94" height="110" alt="">
-      <div class="footer-note">
-        © 2026 Lobato &amp; Salazar Advocacia · Miguel Victor Carvalho Lobato, OAB/MA nº 28.210 · Valdenice Farias de Sousa Salazar, OAB/MA nº 29.357.<br>
-        Publicidade advocatícia em conformidade com o Provimento 205/2021 do CFOAB.
-      </div>
-    </div>
-    <div class="footer-links">
-      <a href="atuacao.html">Atuação</a>
+    <nav class="footer-links" aria-label="Rodapé">
+      <a href="/atuacao.html">Atuação</a>
       <a href="/artigos/">Artigos</a>
-      <a href="equipe.html">Equipe</a>
-      <a href="index.html#contato">Contato</a>
+      <a href="/artigos/calculadora-de-rescisao/">Calculadora</a>
+      <a href="/equipe.html">Equipe</a>
+      <a href="/#escritorio">Escritório</a>
+      <a href="/#contato">Contato</a>
       <a href="https://sistema.lobatoesalazar.cloud/portal/login/" target="_blank" rel="noopener">Área do Cliente</a>
       <a href="https://sistema.lobatoesalazar.cloud/login/" target="_blank" rel="noopener">Área da Equipe</a>
-    </div>
+    </nav>
     <div class="footer-social">
-      <a href="https://www.instagram.com/lobatoesalazar.adv/" target="_blank" rel="noopener" aria-label="Instagram">
-        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/>
-          <circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/>
-          <circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/>
-        </svg>
-      </a>
+      <a href="https://www.instagram.com/lobatoesalazar.adv/" target="_blank" rel="noopener" aria-label="Perfil do escritório no Instagram (abre em outra aba)"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg></a>
+    </div>
+    <div class="footer-brand">
+      <img src="/assets/crest-gold-sm.webp" width="94" height="110" alt="">
+      <p class="footer-note">
+        © 2026 Lobato &amp; Salazar Advocacia · Miguel Victor Carvalho Lobato, <span class="junto">OAB/MA nº 28.210</span> · Valdenice Farias de Sousa Salazar, <span class="junto">OAB/MA nº 29.357</span>.<br>
+        Publicidade advocatícia em conformidade com o Provimento 205/2021 do CFOAB.
+      </p>
     </div>
   </div>
 </footer>
 
-<a class="whatsapp-float" href="https://wa.me/5598985246601?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Lobato%20%26%20Salazar%20Advocacia%20e%20gostaria%20de%20um%20atendimento." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
-  <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M16 3C9.1 3 3.5 8.6 3.5 15.5c0 2.4.7 4.7 1.9 6.6L3 29l7.1-2.3c1.8 1 3.8 1.5 5.9 1.5 6.9 0 12.5-5.6 12.5-12.5S22.9 3 16 3Z" fill="#12200E"/>
-    <path d="M22.3 18.6c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.1-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-2-1.8-2.3-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.1.2 2.2 3.4 5.3 4.7.7.3 1.3.5 1.8.6.7.2 1.4.2 1.9.1.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.1-.3-.2-.6-.3Z" fill="#F5CEA7"/>
-  </svg>
-</a>
+<a class="whatsapp-float" href="https://wa.me/5598985246601?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Lobato%20%26%20Salazar%20Advocacia%20e%20tenho%20interesse%20em%20um%20atendimento." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp (abre em outra aba)"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3C9.1 3 3.5 8.6 3.5 15.5c0 2.4.7 4.7 1.9 6.6L3 29l7.1-2.3c1.8 1 3.8 1.5 5.9 1.5 6.9 0 12.5-5.6 12.5-12.5S22.9 3 16 3Z" fill="#12200E"/><path d="M22.3 18.6c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.1-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-2-1.8-2.3-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.1.2 2.2 3.4 5.3 4.7.7.3 1.3.5 1.8.6.7.2 1.4.2 1.9.1.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.1-.3-.2-.6-.3Z" fill="#F5CEA7"/></svg></a>
+<div class="barra-contato">
+  <a href="tel:+5598985246601"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>Ligar</a>
+  <a href="https://wa.me/5598985246601?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Lobato%20%26%20Salazar%20Advocacia%20e%20tenho%20interesse%20em%20um%20atendimento." target="_blank" rel="noopener"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3C9.1 3 3.5 8.6 3.5 15.5c0 2.4.7 4.7 1.9 6.6L3 29l7.1-2.3c1.8 1 3.8 1.5 5.9 1.5 6.9 0 12.5-5.6 12.5-12.5S22.9 3 16 3Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>WhatsApp</a>
+</div>
 
-<script>
-  const header = document.getElementById('site-header');
-  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 40);
-  document.addEventListener('scroll', onScroll, { passive:true });
-  onScroll();
-
-  const menuToggle = document.getElementById('menu-toggle');
-  const mobileMenu = document.getElementById('mobile-menu');
-  const closeMenu = () => { mobileMenu.classList.remove('open'); menuToggle.setAttribute('aria-expanded','false'); };
-  menuToggle.addEventListener('click', () => {
-    const open = mobileMenu.classList.toggle('open');
-    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-  });
-  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
-
-  const tabBtns = [...document.querySelectorAll('.tab-btn')];
-  const panels = [...document.querySelectorAll('.tab-panel')];
-  const validTabs = tabBtns.map(b => b.dataset.tab);
-  const tabPanelsEl = document.getElementById('tab-panels');
-  const reduceMotionTabs = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let tabTransitioning = false;
-
-  function activateInstant(name){
-    panels.forEach(p => {
-      p.classList.toggle('active', p.dataset.panel === name);
-      p.classList.remove('entering', 'exiting');
-    });
-  }
-
-  function showTab(name, opts = {}){
-    if (!validTabs.includes(name) || tabTransitioning) return;
-    const current = panels.find(p => p.classList.contains('active'));
-    tabBtns.forEach(b => b.classList.toggle('active', b.dataset.tab === name));
-    if (opts.updateHash !== false) {
-      history.replaceState(null, '', '#' + name);
-    }
-
-    const next = panels.find(p => p.dataset.panel === name);
-    if (!next || next === current) return;
-
-    if (!current) {
-      panels.forEach(p => {
-        p.classList.toggle('active', p === next);
-        p.classList.remove('entering', 'exiting');
-      });
-      if (!opts.skipAnim && !reduceMotionTabs) next.classList.add('entering');
-      return;
-    }
-
-    if (opts.skipAnim || reduceMotionTabs) {
-      activateInstant(name);
-      return;
-    }
-
-    tabTransitioning = true;
-    tabPanelsEl.style.height = tabPanelsEl.offsetHeight + 'px';
-    current.classList.add('exiting');
-
-    const runOnce = (fn) => { let done = false; return (...a) => { if (done) return; done = true; fn(...a); }; };
-
-    const afterExit = runOnce(() => {
-      current.removeEventListener('transitionend', onExitEnd);
-      current.classList.remove('active', 'exiting');
-      next.classList.add('active');
-      const endHeight = next.scrollHeight;
-      tabPanelsEl.style.height = endHeight + 'px';
-      next.classList.add('entering');
-
-      const afterHeight = runOnce(() => {
-        tabPanelsEl.removeEventListener('transitionend', onHeightEnd);
-        tabPanelsEl.style.height = 'auto';
-        tabTransitioning = false;
-      });
-      const onHeightEnd = (ev) => { if (ev.target === tabPanelsEl && ev.propertyName === 'height') afterHeight(); };
-      tabPanelsEl.addEventListener('transitionend', onHeightEnd);
-      setTimeout(afterHeight, 600);
-    });
-    const onExitEnd = (e) => { if (e.target === current && e.propertyName === 'opacity') afterExit(); };
-    current.addEventListener('transitionend', onExitEnd);
-    setTimeout(afterExit, 400);
-  }
-
-  tabBtns.forEach(btn => {
-    btn.addEventListener('click', () => showTab(btn.dataset.tab));
-  });
-
-  const hashTab = location.hash.slice(1);
-  const arrivedViaLink = validTabs.includes(hashTab);
-  const initial = arrivedViaLink ? hashTab : validTabs[0];
-  showTab(initial, { skipAnim: !arrivedViaLink, updateHash:false });
-
-  window.addEventListener('hashchange', () => {
-    const name = location.hash.slice(1);
-    if (validTabs.includes(name)) showTab(name, { updateHash:false });
-  });
-
-  // Paralaxe suave nos brilhos de fundo
-  const glows = document.querySelectorAll('.glow');
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (glows.length && !reduceMotion) {
-    document.addEventListener('scroll', () => {
-      const y = window.scrollY;
-      glows.forEach((el, i) => {
-        el.style.transform = `translate3d(0, ${y * (0.06 + i * 0.03)}px, 0)`;
-      });
-    }, { passive:true });
-  }
-
-  // Transicao suave entre paginas do site
-  document.addEventListener('click', (e) => {
-    const a = e.target.closest('a[href]');
-    if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
-    let url;
-    try { url = new URL(a.getAttribute('href'), location.href); } catch { return; }
-    if (url.origin !== location.origin) return;
-    if (url.pathname === location.pathname && url.hash) return;
-    if (reduceMotion) return;
-    e.preventDefault();
-    document.body.classList.add('page-leaving');
-    setTimeout(() => { location.href = a.href; }, 260);
-  });
-</script>
-
+<script src="/assets/site.js?v=5dc8c60b68" defer></script>
 <script defer src="https://estatisticas.lobatoesalazar.cloud/script.js" data-website-id="5f4b9871-2ac4-4f4b-a33e-3b823d370ab8" data-domains="lobatoesalazar.cloud"></script>
-<script src="assets/whatsapp.js" defer></script>
+<script src="/assets/whatsapp.js?v=5dc8c60b68" defer></script>
 </body>
 </html>

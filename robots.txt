@@ -1,5 +1,8 @@
 User-agent: *
 Allow: /
+# A pasta fonte/ e o montar.py são a matéria-prima das páginas, não páginas.
+Disallow: /fonte/
+Disallow: /montar.py
 
 Sitemap: https://lobatoesalazar.cloud/sitemap.xml
 Sitemap: https://lobatoesalazar.cloud/artigos/sitemap.xml
